@@ -23,6 +23,7 @@ for p in sorted(W.glob('*.html')):
     t, d = re.search('<title>(.*?)</title>', s).group(1), re.search('name="description" content="(.*?)"', s).group(1)
     tit[t] += 1; desc[d] += 1
     if len(d) > 160: mal.append(f'{p.name}: descripción de {len(d)}')
+    if s.count('class="cta"') != 1: mal.append(f'{p.name}: falta el llamado a sacar turno')
     if len(re.findall('<h1', s)) != 1: mal.append(f'{p.name}: h1 != 1')
     for j in re.findall(r'(?s)<script type="application/ld\+json">(.*?)</script>', s): json.loads(j)
     for i in re.findall('<img[^>]+>', s):

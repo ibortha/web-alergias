@@ -55,6 +55,11 @@ def credito(n):
     c = CREDITOS[n]
     return f'Foto: {H.escape(c["autor"])}, <a href="{H.escape(c["pag"])}">{c["lic"].replace("Public domain", "dominio público")}</a>'
 
+def cta(arch, link=True):
+    q, a = CTA[arch]
+    return f'<p class="cta">{q + " " if q else ""}' + (f'<a href="{WA}">{a}</a>' if link else a) + '</p>'
+
+
 def pagina(archivo, titulo, descripcion, cuerpo, corto, extra='', migas=(), seccion=None):
     act = seccion or archivo
     nav = NL.join('<li><a href="%s"%s>%s</a></li>' % (h, ' aria-current="page"' if h == act else '', t) for h, t in NAV)
@@ -162,6 +167,7 @@ f'''<div class="ancho inicio">
 <span class="estado" data-estado>Lun, mar y jue de 9 a 18 · mié y vie de 9 a 12</span>
 <h1>Alergia e inmunología en Recoleta.</h1>
 <p class="bajada">Junín 1390, planta baja.</p>
+{cta("index.html", False)}
 <div class="botones">
 <a class="btn lleno" href="{WA}">{ICONO_WA}Pedir turno por WhatsApp</a>
 <a class="btn" href="estudios.html">Qué estudios hacemos</a>
@@ -193,7 +199,7 @@ pagina('alergias.html', f'Alergias por causa y por síntoma · {NOMBRE}',
  'Guía de alergias en Buenos Aires: pólenes, ácaros, mascotas, medicamentos, alimentos, piel, asma, picaduras y trabajo. Por síntoma y por mes.',
 f'''<div class="ancho pagina">
 <div class="titulo"><h1>Alergias</h1>
-<p>Una alergia es una defensa que se equivoca: el cuerpo reacciona contra algo que a la mayoría no le hace nada, como un polen o un alimento. Lo primero es saber contra qué.</p></div>
+<div><p>Una alergia es una defensa que se equivoca: el cuerpo reacciona contra algo que a la mayoría no le hace nada, como un polen o un alimento. Lo primero es saber contra qué.</p>{cta("alergias.html")}</div></div>
 <ul class="grilla">
 {grilla}
 </ul>
@@ -230,6 +236,7 @@ f'''<article class="ancho pagina">
 <h1>{a.get("titulo", a["n"])}</h1>
 <p class="bajada">{a["t"]}</p>
 {barra}
+{cta(a["arch"], False)}
 <div class="botones"><a class="btn lleno" href="{WA}">{ICONO_WA}Pedir turno</a></div>
 </div>
 <figure>{foto(a["id"], a["alt"], "(max-width:900px) 100vw, 620px", False)}<figcaption>{credito(a["id"])}</figcaption></figure>
@@ -254,7 +261,7 @@ pagina('estudios.html', f'Estudios y tratamientos · {NOMBRE}',
  'Pruebas de alergia en la piel, espirometría computada, alergia a medicamentos y contrastes, alergia laboral e inmunoterapia sublingual en Recoleta.',
 f'''<div class="ancho pagina">
 <div class="titulo"><h1>Estudios y tratamientos</h1>
-<p>Ningún estudio se hace sin consulta: el médico decide cuál corresponde en cada caso. Vea <a href="antes-de-venir.html">cómo prepararse</a>.</p></div>
+<div><p>Ningún estudio se hace sin consulta: el médico decide cuál corresponde en cada caso. Vea <a href="antes-de-venir.html">cómo prepararse</a>.</p>{cta("estudios.html")}</div></div>
 <ul class="estudios">
 {NL.join(estudio(*e) for e in ESTUDIOS)}
 </ul>
@@ -266,7 +273,7 @@ lista = NL.join(f'<li><img src="img/{f}.webp" width="640" height="800" alt="{n}"
 pagina('medicos.html', f'Médicos · {NOMBRE}',
  'Los médicos del Consultorio de Alergias Borthaburu, en Recoleta: Dr. Pedro H. Borthaburu, Dr. Eduardo Bacigaluppi y Dr. Héctor Suli.',
 f'''<div class="ancho pagina">
-<div class="titulo"><h1>Médicos</h1><p>Los tres atienden alergia e inmunología en Junín 1390.</p></div>
+<div class="titulo"><h1>Médicos</h1><div><p>Los tres atienden alergia e inmunología en Junín 1390.</p>{cta("medicos.html")}</div></div>
 <ul class="medicos">
 {lista}
 </ul>
@@ -281,7 +288,7 @@ pagina('turnos.html', f'Turnos, horario y coberturas · {NOMBRE}',
  'Pida turno por WhatsApp al 11 3602 1480. Horario de atención, coberturas (OSDE y Omint) y qué traer a la consulta.',
 f'''<div class="ancho pagina">
 <div class="titulo"><h1>Turnos y horario</h1>
-<p>Complete tres datos y se abre WhatsApp con el mensaje escrito. Si prefiere hablar, llame al <a href="tel:+541147151383">11&nbsp;4715&nbsp;1383</a>.</p></div>
+<div>{cta("turnos.html", False)}<p>Complete tres datos y se abre WhatsApp con el mensaje escrito. Si prefiere hablar, llame al <a href="tel:+541147151383">11&nbsp;4715&nbsp;1383</a>.</p></div></div>
 <div class="turnos">
 <div>
 <form class="form" data-turno novalidate>
@@ -314,7 +321,7 @@ def grupo(g, qs):
     return f'<section class="faq"><h2>{g}</h2><div>' + NL.join(f'<details><summary>{q}</summary><p>{r}</p></details>' for q, r in qs) + '</div></section>'
 pagina('preguntas.html', f'Preguntas frecuentes · {NOMBRE}',
  'Turnos, coberturas, qué llevar, si hay que dejar el antialérgico antes de la prueba y cuándo una alergia es una urgencia.',
- '<div class="ancho pagina preguntas"><div class="titulo"><h1>Preguntas frecuentes</h1><div><label for="f-buscar">Busque una palabra</label><input id="f-buscar" type="search" data-buscar placeholder="Ej.: antialérgico" autocomplete="off"></div></div>\n<p class="sin-resultado" role="status" data-sin hidden></p>\n' + NL.join(grupo(*g) for g in PREGUNTAS) + '\n</div>',
+ '<div class="ancho pagina preguntas"><div class="titulo"><h1>Preguntas frecuentes</h1><div><label for="f-buscar">Busque una palabra</label><input id="f-buscar" type="search" data-buscar placeholder="Ej.: antialérgico" autocomplete="off">' + cta("preguntas.html") + '</div></div>\n<p class="sin-resultado" role="status" data-sin hidden></p>\n' + NL.join(grupo(*g) for g in PREGUNTAS) + '\n</div>',
  'Preguntas frecuentes', ld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
     {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plano(r)}} for _, qs in PREGUNTAS for q, r in qs]}))
 
@@ -322,7 +329,7 @@ pagina('preguntas.html', f'Preguntas frecuentes · {NOMBRE}',
 def guia(arch, t, h1, baj, desc, cuerpo, fs, corto, imprimir=True, migas=(), seccion=None):
     boton = '<div class="botones"><button type="button" class="btn" data-imprimir>Imprimir</button></div>' if imprimir else ''
     pagina(arch, f'{t} · {NOMBRE}', desc, f'''<div class="ancho pagina guia">
-<div class="titulo"><h1>{h1}</h1><div><p>{baj}</p>{boton}</div></div>
+<div class="titulo"><h1>{h1}</h1><div><p>{baj}</p>{cta(arch)}{boton}</div></div>
 {cuerpo}
 <p class="fuentes">Fuentes: {" · ".join(f'<a href="{u}">{n}</a>' for n, u in fs)}. Actualizado el {FECHA_LARGA}. No reemplaza la consulta.</p>
 </div>''', corto, migas=migas, seccion=seccion)
@@ -369,7 +376,7 @@ def mins(k): return round(RUTAS[k] / 80)
 pagina('como-llegar.html', f'Cómo llegar · {NOMBRE}',
  'Junín 1390, planta baja, entre Juncal y Peña, Recoleta. Mapa con el camino a pie desde el subte H, estaciones Las Heras y Santa Fe.',
 f'''<div class="ancho pagina">
-<div class="titulo"><h1>Cómo llegar</h1><p>Junín al 1300, casi esquina Peña, a unos 400 metros del Cementerio de la Recoleta.</p></div>
+<div class="titulo"><h1>Cómo llegar</h1><div><p>Junín al 1300, casi esquina Peña, a unos 400 metros del Cementerio de la Recoleta.</p>{cta("como-llegar.html")}</div></div>
 <div class="llegar">
 <figure>
 <div class="marco">{MAPA}</div>
@@ -389,7 +396,7 @@ f'''<div class="ancho pagina">
 
 # ---------------- Legales ----------------
 def legal(arch, t, desc, cuerpo):
-    pagina(arch, f'{t} · {NOMBRE}', desc, f'<div class="ancho pagina prosa legal"><h1>{t}</h1><p class="fuentes">Vigente desde el {FECHA_LARGA}.</p>{cuerpo}</div>', t)
+    pagina(arch, f'{t} · {NOMBRE}', desc, f'<div class="ancho pagina prosa legal"><h1>{t}</h1><p class="fuentes">Vigente desde el {FECHA_LARGA}.</p>{cta(arch)}{cuerpo}</div>', t)
 
 cook = ('<p>Usamos Google Analytics para contar visitas, solo si lo acepta en el aviso. Puede cambiar de idea con el botón «Cookies» del pie. Google puede procesar esos datos fuera del país.</p>' if GA4 else
         '<p>El sitio no usa cookies propias, ni publicidad, ni herramientas que midan sus visitas. Por eso no le mostramos un aviso para aceptarlas.</p>')

@@ -361,3 +361,11 @@ figcaption a{color:inherit}
 }
 @media (max-width:340px){.medicos li{grid-template-columns:84px 1fr;gap:12px}.medicos h2{font-size:21px}.wa{padding:9px 11px}}
 @media (prefers-reduced-motion:reduce){.flotante{transition:none}@view-transition{navigation:none}}
+
+/* Llamado a sacar turno, en la bajada de cada página */
+.cta,.titulo p.cta{margin-top:10px;font-weight:600;color:var(--texto)}
+.cta a{text-underline-offset:3px}
+.titulo .cta:first-child{margin:0 0 6px}
+.inicio .cta{font-size:19px;margin-top:6px}
+.nota-cab .cta{font-size:19px;margin-top:20px}
+.cta + .botones{margin-top:16px}

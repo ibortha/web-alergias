@@ -144,6 +144,34 @@ ESTUDIOS = [
 CUANDO = [('En primavera', 'pastos'), ('Al despertarme', 'acaros'), ('Cerca de un gato', 'mascotas'), ('De noche, con tos', 'asma'),
           ('Después de comer', 'alimentos'), ('Con un remedio', 'medicamentos'), ('En el trabajo', 'laboral'), ('Me salen ronchas', 'piel')]
 
+# Llamado a sacar turno en la bajada de cada página: (pregunta o entrada, acción).
+# En la portada, las notas y Turnos la acción no es link, porque el botón está justo abajo.
+CTA = {
+ 'index.html': ('', 'Saque un turno y despeje sus dudas.'),
+ 'alergias.html': ('¿No sabe cuál es la suya?', 'Saque un turno y despeje sus dudas'),
+ 'alergia-pastos.html': ('¿Será el pasto?', 'Saque un turno y confírmelo.'),
+ 'alergia-platano.html': ('¿Alergia o resfrío?', 'Saque un turno y despeje la duda.'),
+ 'alergia-acaros.html': ('¿Serán los ácaros?', 'Saque un turno y confírmelo.'),
+ 'alergia-mascotas.html': ('¿Será su mascota?', 'Saque un turno y confírmelo.'),
+ 'alergia-medicamentos.html': ('¿Le hizo mal un remedio?', 'Saque un turno y consúltelo.'),
+ 'alergia-alimentos.html': ('¿Le cae mal una comida?', 'Saque un turno y despeje la duda.'),
+ 'alergia-laboral.html': ('¿Será algo del trabajo?', 'Saque un turno y consúltelo.'),
+ 'alergia-piel.html': ('¿No sabe cuál es la suya?', 'Saque un turno y despeje la duda.'),
+ 'alergia-asma.html': ('¿Tiene una tos que no se va?', 'Saque un turno y consúltelo.'),
+ 'alergia-picaduras.html': ('¿Ya tuvo una reacción?', 'Saque un turno y consúltelo.'),
+ 'estudios.html': ('¿No sabe si necesita uno?', 'Saque un turno y despeje la duda'),
+ 'medicos.html': ('', 'Saque un turno y despeje sus dudas en la consulta'),
+ 'turnos.html': ('', 'Saque su turno y despeje sus dudas en la consulta.'),
+ 'preguntas.html': ('¿No encuentra su respuesta?', 'Saque un turno y despeje sus dudas'),
+ 'antes-de-venir.html': ('¿Todavía no tiene turno?', 'Sáquelo por WhatsApp'),
+ 'escuela.html': ('¿Necesita el plan por escrito?', 'Saque un turno y consúltelo'),
+ 'colegas.html': ('¿Su paciente necesita turno?', 'Puede sacarlo por WhatsApp'),
+ 'como-llegar.html': ('¿Todavía no tiene turno?', 'Sáquelo antes de venir'),
+ 'privacidad.html': ('¿Buscaba un turno?', 'Sáquelo por WhatsApp'),
+ 'terminos.html': ('¿Buscaba un turno?', 'Sáquelo por WhatsApp'),
+ 'creditos.html': ('¿Buscaba un turno?', 'Sáquelo por WhatsApp'),
+}
+
 MEDICOS = [('dr-borthaburu', 'Dr. Pedro H. Borthaburu'), ('dr-bacigaluppi', 'Dr. Eduardo Bacigaluppi'), ('dr-suli', 'Dr. Héctor Suli')]
 
 PREGUNTAS = [

@@ -42,7 +42,7 @@ TITULO = {'estudios': 'Estudios y tratamientos', 'preguntas': 'Preguntas frecuen
 def limpio(s):
     s = re.search(r'<main[^>]*>(.*)</main>', s, re.S).group(1)
     s = re.sub(r'<(svg|figure|form|script|input|label|nav)\b.*?</\1>|<(img|input)\b[^>]*>', '', s, flags=re.S)
-    s = re.sub(r'<(\w+) class="(?:migas|siguiente|botones|meses[^"]*|sin-resultado|registro[^"]*)"[^>]*>.*?</\1>', '', s, flags=re.S)
+    s = re.sub(r'<(\w+) class="(?:migas|siguiente|cta|botones|meses[^"]*|sin-resultado|registro[^"]*)"[^>]*>.*?</\1>', '', s, flags=re.S)
     s = re.sub(r'<a [^>]*href="(https://[^"]*)"[^>]*>(.*?)</a>', lambda m: m[2] if 'wa.me' in m[1] else f'<a href="{m[1]}" target="_blank" rel="noopener">{m[2]}</a>', s, flags=re.S)
     s = re.sub(r'<a (?![^>]*target=)[^>]*>(.*?)</a>', r'\1', s, flags=re.S)
     s = re.sub(r'<summary>(.*?)</summary>', r'<h3>\1</h3>', s, flags=re.S)
