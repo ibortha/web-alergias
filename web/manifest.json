@@ -1,0 +1,21 @@
+{
+ "name": "Consultorio de Alergias Borthaburu",
+ "short_name": "Borthaburu",
+ "lang": "es-AR",
+ "start_url": "./",
+ "display": "browser",
+ "background_color": "#e6e9ed",
+ "theme_color": "#e6e9ed",
+ "icons": [
+  {
+   "src": "img/icono-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

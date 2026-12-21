@@ -1,0 +1,316 @@
+/* Consultorio de Alergias Borthaburu
+   Negro sobre gris, un solo azul de acento, rojo solo para urgencias.
+   Títulos en Gelasio, texto en Source Sans 3.
+   Sitio de páginas cortas: cada página entra en una pantalla de compu. */
+:root{
+  --fondo:#e6e9ed;
+  --manzana:#d9dde3;
+  --superficie:#f4f5f7;
+  --linea:#c4cad3;
+  --texto:#16191f;
+  --texto-suave:#525866;
+  --marca:#1e4fb8;
+  --marca-fuerte:#12358a;
+  --marca-suave:#d5e0f7;
+  --alerta:#b42318;
+  --subte-h:#ffd100;
+
+  --serif:Gelasio,Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ancho:1180px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--texto);font:400 17px/1.5 var(--sans);min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+img{max-width:100%;display:block}
+a{color:var(--marca)}
+a:hover{color:var(--marca-fuerte)}
+:focus-visible{outline:3px solid var(--marca);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;text-wrap:balance}
+p{margin:0}
+.ancho{max-width:var(--ancho);margin:0 auto;padding:0 24px}
+.saltar{position:absolute;left:-999px;top:8px;background:var(--texto);color:var(--fondo);padding:8px 14px;z-index:30}
+.saltar:focus{left:8px}
+
+/* Encabezado */
+.enc{border-bottom:1px solid var(--texto)}
+.enc .ancho{display:flex;align-items:center;gap:32px;height:72px}
+.enc .logo img{height:42px;width:auto}
+.nav{display:flex;gap:26px;margin:0 0 0 auto;padding:0;list-style:none}
+.nav a{color:var(--texto);text-decoration:none;font-size:16px;font-weight:600;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--linea);color:var(--texto)}
+.nav a[aria-current="page"]{border-color:var(--texto)}
+.wa{display:inline-flex;align-items:center;gap:8px;background:var(--marca);color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:10px 16px;border-radius:999px;white-space:nowrap}
+.wa:hover{background:var(--marca-fuerte);color:#fff}
+.wa svg{width:18px;height:18px}
+
+/* Pie */
+.pie{border-top:1px solid var(--texto);font-size:14px;color:var(--texto-suave)}
+.pie .ancho{display:flex;flex-wrap:wrap;gap:6px 28px;padding-top:16px;padding-bottom:18px}
+.pie b{color:var(--texto);font-weight:600}
+.pie .urg{color:var(--alerta)}
+
+/* Estado abierto/cerrado */
+.estado{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600}
+.estado::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--texto-suave)}
+.estado.abierto::before{background:#1f8a4c}
+
+/* ---------- Inicio ---------- */
+.inicio{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;padding-top:48px;padding-bottom:40px;align-items:start}
+.inicio h1{font-size:clamp(40px,4.6vw,62px);line-height:1.02;letter-spacing:-.015em;margin:18px 0 20px}
+.inicio .bajada{font-size:19px;max-width:34ch}
+.botones{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:12px 22px;border-radius:999px;font:600 17px/1.2 var(--sans);text-decoration:none;border:1.5px solid var(--texto);color:var(--texto);background:transparent}
+.btn:hover{background:var(--texto);color:var(--fondo)}
+.btn.lleno{background:var(--marca);border-color:var(--marca);color:#fff}
+.btn.lleno:hover{background:var(--marca-fuerte);border-color:var(--marca-fuerte)}
+.btn svg{width:20px;height:20px}
+.nota{margin-top:26px;font-size:15px;color:var(--texto-suave);max-width:40ch}
+.nota.urg{color:var(--alerta);margin-top:14px}
+
+.alergias-cab{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px}
+.alergias-cab h2{font-size:26px}
+.flechas{display:flex;gap:8px}
+.flechas button{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--texto);background:transparent;color:var(--texto);font-size:20px;line-height:1;cursor:pointer}
+.flechas button:hover{background:var(--texto);color:var(--fondo)}
+.carrusel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;margin-right:-24px;padding-right:24px;scrollbar-width:thin}
+.carrusel:focus-visible{outline-offset:6px}
+.alergia{flex:0 0 272px;min-width:0;scroll-snap-align:start;background:var(--superficie);border-top:3px solid var(--texto);padding:22px 22px 20px;display:flex;flex-direction:column;gap:14px;min-height:400px}
+.alergia h3{font-size:38px;line-height:1;letter-spacing:-.01em}
+.alergia .cuando{font-size:14px;color:var(--texto-suave);font-weight:600}
+.meses{display:grid;grid-template-columns:repeat(12,1fr);gap:3px}
+.meses span{height:22px;background:var(--manzana);font:600 10px/22px var(--sans);text-align:center;color:var(--texto-suave)}
+.meses .n1{background:#c9d4ec}
+.meses .n2{background:#7d9ad8;color:#fff}
+.meses .n3{background:var(--marca);color:#fff}
+.meses .hoy{outline:2px solid var(--texto);outline-offset:1px}
+.alergia p{font-size:16px;line-height:1.5}
+.alergia .consultar{margin-top:auto;font-weight:600;text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+.alergia .consultar:hover{text-decoration:underline}
+.alergia .ahora{align-self:flex-start;font:600 12px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;background:var(--texto);color:var(--fondo);padding:6px 8px}
+.alergia.temporada{background:var(--texto);color:var(--fondo);border-top-color:var(--marca)}
+.alergia.temporada .cuando{color:#b9bfca}
+.alergia.temporada .ahora{background:var(--fondo);color:var(--texto)}
+.alergia.temporada .meses span{background:#2b3039;color:#9aa1ad}
+.alergia.temporada .meses .n1{background:#3d4d72;color:#d6dcea}
+.alergia.temporada .meses .n2{background:#5f7fcb;color:#fff}
+.alergia.temporada .meses .n3{background:#8fb2ff;color:var(--texto)}
+.alergia.temporada .meses .hoy{outline-color:var(--fondo)}
+.alergia.temporada .consultar{color:#a9c3ff}
+.fuentes{font-size:13px;color:var(--texto-suave);margin-top:6px}
+.fuentes a{color:var(--texto-suave)}
+
+/* ---------- Páginas internas ---------- */
+.pagina{padding-top:44px;padding-bottom:48px}
+.titulo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:end;padding-bottom:22px;border-bottom:1px solid var(--linea);margin-bottom:8px}
+.titulo h1{font-size:clamp(36px,4vw,52px);line-height:1.05;letter-spacing:-.01em}
+.titulo p{color:var(--texto-suave);max-width:52ch}
+
+/* Estudios */
+.estudios{list-style:none;margin:0;padding:0;counter-reset:e}
+.estudio{counter-increment:e;display:grid;grid-template-columns:70px minmax(0,4fr) minmax(0,7fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--linea);align-items:baseline}
+.estudio::before{content:counter(e,decimal-leading-zero);font:400 22px/1 var(--serif);color:var(--texto-suave)}
+.estudio h2{font-size:25px;line-height:1.2}
+.estudio p{color:var(--texto)}
+.estudio details{margin-top:8px}
+.estudio summary{cursor:pointer;font-weight:600;color:var(--marca);width:max-content}
+.estudio details p,.estudio details ul{margin-top:8px;color:var(--texto-suave)}
+.estudio details ul{padding-left:18px}
+
+/* Médicos */
+.medicos{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none;margin:28px 0 0;padding:0}
+.medicos img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;margin-bottom:14px}
+.medicos h2{font-size:24px}
+.medicos p{color:var(--texto-suave);font-size:16px}
+
+/* Turnos */
+.turnos{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:56px;margin-top:28px}
+.pasos{list-style:none;margin:0;padding:0;counter-reset:p}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:56px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--linea)}
+.pasos li:first-child{padding-top:0}
+.pasos li::before{content:counter(p);font:400 40px/1 var(--serif)}
+.pasos h2{font-size:23px;margin-bottom:4px}
+.pasos p{color:var(--texto-suave)}
+.lado h2{font-size:23px;margin-bottom:10px}
+.lado + .lado{margin-top:28px}
+.horario{width:100%;border-collapse:collapse;font-size:17px}
+.horario th{text-align:left;font-weight:400;padding:8px 0;border-bottom:1px solid var(--linea)}
+.horario td{text-align:right;padding:8px 0;border-bottom:1px solid var(--linea);font-weight:600;font-variant-numeric:tabular-nums}
+.horario tr.hoy th,.horario tr.hoy td{font-weight:700}
+.horario tr.hoy th::after{content:" · hoy";font-weight:400;color:var(--texto-suave)}
+.horario .cerrado{color:var(--texto-suave);font-weight:400}
+.cober{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.cober span{font:700 22px/1 var(--serif);border:1.5px solid var(--texto);padding:12px 18px}
+.lado .chico{font-size:15px;color:var(--texto-suave)}
+
+/* Cómo llegar */
+.llegar{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:40px;margin-top:28px;align-items:start}
+.mapa{width:100%;height:auto;display:block;border:1px solid var(--texto)}
+.datos{display:flex;flex-direction:column;gap:22px}
+.datos h2{font-size:28px;line-height:1.15}
+.datos .sub{color:var(--texto-suave);margin-top:6px}
+.subte{list-style:none;margin:0;padding:0;border-top:1px solid var(--linea)}
+.subte li{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--linea)}
+.subte i{width:30px;height:30px;border-radius:50%;background:var(--subte-h);color:var(--texto);font:700 15px/30px var(--sans);text-align:center;font-style:normal}
+.subte b{font-weight:600;display:block}
+.subte small{color:var(--texto-suave);font-size:14px}
+.subte .min{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+
+/* Mapa (SVG) */
+.m-manzana{fill:var(--manzana)}
+.m-plaza{fill:#ccd3cb}
+.m-cementerio{fill:#cdd1d8}
+.m-rayas{stroke:#b8bdc6;stroke-width:2}
+.m-hito{fill:#c8cdd5}
+.m-peaton{fill:none;stroke:var(--superficie);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.m-calle{fill:none;stroke:var(--superficie);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.m-av{fill:none;stroke:#fff;stroke-width:13;stroke-linecap:round;stroke-linejoin:round}
+.m-junin{fill:none;stroke:#fff;stroke-width:11;stroke-linecap:round;stroke-linejoin:round}
+.m-et-junin{font:700 13px var(--sans);letter-spacing:.12em;fill:var(--texto);paint-order:stroke;stroke:#fff;stroke-width:4px}
+.m-ruta{fill:none;stroke:var(--marca);stroke-width:4;stroke-dasharray:1 9;stroke-linecap:round;stroke-linejoin:round}
+.m-et,.m-et-av,.m-subte-nombre{font-family:var(--sans);paint-order:stroke;stroke:var(--superficie);stroke-width:4px;stroke-linejoin:round}
+.m-et{font-size:12.5px;fill:var(--texto-suave)}
+.m-et-av{font-size:14px;font-weight:600;fill:var(--texto);stroke:#fff}
+.m-lugar{font:italic 400 15px var(--serif);fill:var(--texto-suave)}
+.m-subte circle{fill:var(--subte-h);stroke:var(--texto);stroke-width:2}
+.m-subte text{font:700 15px var(--sans);fill:var(--texto)}
+.m-subte-nombre{font-size:14px;font-weight:600;fill:var(--texto)}
+.m-pin circle{fill:var(--texto)}
+.m-pin .m-pin-halo{fill:rgba(30,79,184,.16);stroke:var(--marca);stroke-width:2}
+.m-cartel rect{fill:var(--texto)}
+.m-cartel-1{font:700 18px var(--serif);fill:#fff}
+.m-cartel-2{font:400 13px var(--sans);fill:#c9ced6}
+.m-norte circle{fill:var(--superficie);stroke:var(--texto);stroke-width:1.5}
+.m-norte path{fill:var(--texto)}
+.m-norte text{font:700 9px var(--sans);fill:var(--texto)}
+.m-escala path{fill:none;stroke:var(--texto);stroke-width:2}
+.m-escala text{font:600 13px var(--sans);fill:var(--texto)}
+.m-credito{font:400 11px var(--sans);fill:var(--texto-suave)}
+
+/* ---------- Celular ---------- */
+@media (max-width:900px){
+  .inicio,.titulo,.turnos,.llegar{grid-template-columns:minmax(0,1fr);gap:28px}
+  .medicos{grid-template-columns:1fr 1fr}
+  .estudio{grid-template-columns:48px 1fr;gap:6px 14px}
+  .estudio > p,.estudio > div{grid-column:2}
+}
+@media (max-width:760px){
+  .enc .ancho{height:auto;flex-wrap:wrap;gap:0;padding-top:12px}
+  .enc .logo{flex:1}
+  .nav{order:3;width:calc(100% + 48px);margin:10px -24px 0;padding:0 24px;gap:20px;overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--linea)}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{display:block;padding:12px 0;white-space:nowrap}
+  .wa{padding:9px 14px;font-size:15px}
+  .inicio{padding-top:28px}
+  .inicio h1{margin-top:12px;font-size:38px}
+  .botones .btn{width:100%;justify-content:center}
+  .alergia{flex-basis:82%}
+  .flechas{display:none}
+  .medicos{grid-template-columns:1fr;gap:24px}
+  .medicos li{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center}
+  .medicos img{margin:0}
+  .pagina{padding-top:28px}
+}
+@media (prefers-reduced-motion:reduce){.carrusel{scroll-behavior:auto}}
+
+/* ---------- Tipografías propias ---------- */
+@font-face{font-family:Gelasio;src:url(fuentes/gelasio.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:Gelasio;src:url(fuentes/gelasio-italica.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(fuentes/source-sans-3.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+
+/* ---------- Fotos, notas de alergias, preguntas y legales ---------- */
+figure{margin:0}
+[hidden]{display:none!important}
+figcaption{font-size:13px;color:var(--texto-suave);margin-top:6px}
+figcaption a{color:inherit}
+.enc nav{margin-left:auto}
+.nav{gap:22px;margin:0}
+.alergia{position:relative;padding-top:0}
+.alergia > img{width:calc(100% + 44px);max-width:none;height:170px;object-fit:cover;margin:0 -22px}
+.alergia h3{font-size:32px;margin-bottom:6px}
+.alergia h3 a{color:inherit;text-decoration:none}
+.alergia h3 a::after{content:"";position:absolute;inset:0}
+.alergia .consultar{color:var(--marca)}
+.alergia:hover .consultar{text-decoration:underline}
+.alergia .ahora{position:absolute;top:12px;left:12px}
+.grilla{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 20px}
+.grilla a{display:block;color:var(--texto);text-decoration:none}
+.grilla img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin-bottom:10px}
+.grilla b{display:block;font:400 23px/1.2 var(--serif)}
+.grilla a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.grilla small{font-size:15px;color:var(--texto-suave)}
+.sub-t{font-size:30px;margin:48px 0 14px}
+.tabla table{width:100%;border-collapse:collapse}
+.tabla th,.tabla td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--linea);font-weight:400}
+.tabla thead th{font-weight:600;font-size:15px;border-color:var(--texto)}
+.prosa p,.prosa li{max-width:68ch}
+.aviso{border-left:4px solid var(--alerta);background:var(--superficie);padding:14px 18px;margin-top:28px;max-width:78ch}
+.aviso b{color:var(--alerta)}
+.migas{font-size:15px;color:var(--texto-suave);margin-bottom:18px}
+.nota-cab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:center}
+.nota-cab h1{font-size:clamp(42px,5vw,66px);line-height:1;letter-spacing:-.015em}
+.nota-cab .bajada{font-size:20px;margin-top:16px;max-width:36ch}
+.nota-cab img{width:100%;height:auto}
+.meses-fila{margin-top:22px;max-width:380px}
+.bloques{display:grid;grid-template-columns:1fr 1fr;gap:32px 48px;margin:36px 0 28px}
+.bloques section{border-top:1px solid var(--texto);padding-top:14px}
+.bloques h2{font-size:25px;margin-bottom:8px}
+.bloques p + p,.bloques ul + p{margin-top:10px}
+.bloques ul,.legal ul,.traer ul{margin:0;padding-left:20px}
+.bloques li + li{margin-top:4px}
+.legal ul{margin-top:12px}
+.siguiente{margin-top:18px;font:400 21px/1.3 var(--serif)}
+.estudio details figure{max-width:420px;margin-top:14px}
+.estudio details img{width:100%;height:auto}
+.estudio details a{color:var(--marca)}
+.faq{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--linea)}
+.faq h2{font-size:27px}
+.faq details{border-bottom:1px solid var(--linea)}
+.faq details:last-child{border:0}
+.faq summary{cursor:pointer;padding:12px 0;font-weight:600;font-size:18px}
+.faq details p{padding:0 0 16px;max-width:66ch}
+.form{display:grid;gap:16px;background:var(--superficie);padding:24px;border-top:3px solid var(--texto)}
+.form label{display:block;font-weight:600;margin-bottom:6px}
+.form input,.form select{width:100%;min-height:48px;padding:10px 12px;border:1px solid #6b7280;border-radius:4px;background:#fff;color:var(--texto);font:400 17px/1.3 var(--sans)}
+.form [aria-invalid="true"]{border-color:var(--alerta);border-width:2px}
+.form .error{color:var(--alerta);font-size:15px;margin-top:4px}
+.form .btn{justify-content:center;cursor:pointer}
+.chico{font-size:15px;color:var(--texto-suave)}
+.lado .chico{margin-top:8px}
+.traer{margin-top:28px}
+.legal h1{font-size:clamp(34px,4vw,48px);line-height:1.1}
+.legal h2{font-size:24px;margin:28px 0 6px}
+.legal p + p{margin-top:10px}
+.calle{margin-top:6px}
+.calle img{width:100%;height:auto}
+.pie .pie-datos{padding-bottom:0}
+.pie .pie-legal{padding-top:6px;justify-content:space-between}
+.pie a{color:inherit}
+.pie button{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+.flotante{display:none}
+.galletas{position:fixed;z-index:40;left:16px;right:16px;bottom:16px;max-width:560px;background:var(--superficie);border:1px solid var(--texto);padding:18px}
+.galletas .botones{margin-top:12px}
+.galletas .btn{flex:1;justify-content:center}
+@media (max-width:1060px){.nav{gap:16px}.nav a{font-size:15px}}
+@media (max-width:900px){
+  .grilla{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nota-cab,.bloques,.faq{grid-template-columns:minmax(0,1fr);gap:24px}
+  .faq{gap:6px}
+}
+@media (max-width:860px){
+  .enc .ancho{height:auto;flex-wrap:wrap;gap:0;padding-top:12px}
+  .enc .logo{flex:1}
+  .enc nav{order:3;width:100%;margin:10px 0 0;border-top:1px solid var(--linea)}
+  .nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:0 14px;width:100%;margin:0;padding:4px 0 6px;overflow:visible;border:0}
+  .nav a{display:inline-block;padding:10px 0 6px;font-size:16px}
+  .flotante{display:grid;place-items:center;position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:var(--marca);color:#fff;z-index:20;box-shadow:0 3px 12px rgba(22,25,31,.3)}
+  .flotante svg{width:28px;height:28px}
+  .pie .ancho{padding-right:90px}
+  .tabla thead{display:none}
+  .tabla tr{display:block;padding:12px 0;border-bottom:1px solid var(--linea)}
+  .tabla th,.tabla td{display:block;border:0;padding:2px 0}
+  .tabla tbody th{font:400 21px/1.25 var(--serif)}
+}
+@media print{.enc nav,.wa,.flotante,.botones,.form{display:none}}
