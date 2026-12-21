@@ -37,6 +37,18 @@
 - [Asma](https://www.alergiaborthaburu.com.ar/alergia-asma.html): Asma y alergia: síntomas, qué dispara los ataques, señales de urgencia y para qué sirve la espirometría.
 - [Picaduras](https://www.alergiaborthaburu.com.ar/alergia-picaduras.html): Picaduras de abejas, avispas y mosquitos: qué reacción es normal, cuándo es alergia, qué hacer en el momento y cuándo ir a la guardia.
 - [Alergia y escuela](https://www.alergiaborthaburu.com.ar/escuela.html): Qué informar a la escuela si su hijo tiene asma o una alergia: plan por escrito, desencadenantes, remedios, contactos y cómo reconocer una urgencia.
+- [Rinitis alérgica](https://www.alergiaborthaburu.com.ar/nota-rinitis-alergica.html): Rinitis alérgica: qué es, síntomas, en qué se diferencia de un resfrío, qué la dispara y cómo se estudia.
+- [Conjuntivitis alérgica](https://www.alergiaborthaburu.com.ar/nota-conjuntivitis-alergica.html): Conjuntivitis alérgica: síntomas, causas más comunes, qué ayuda y cuándo consultar.
+- [¿Rinitis o sinusitis?](https://www.alergiaborthaburu.com.ar/nota-rinitis-o-sinusitis.html): Diferencias entre rinitis alérgica y sinusitis: síntomas, duración y por qué la alergia puede llevar a la sinusitis.
+- [Anafilaxia](https://www.alergiaborthaburu.com.ar/nota-anafilaxia.html): Anafilaxia: qué es, causas más comunes, señales de alarma, qué hacer en el momento y por qué hay que estudiarla después.
+- [Angioedema](https://www.alergiaborthaburu.com.ar/nota-angioedema.html): Angioedema: qué es, en qué se diferencia de la urticaria, causas, cuándo es una urgencia y cómo se estudia.
+- [Alergia a la leche de vaca en bebés](https://www.alergiaborthaburu.com.ar/nota-alergia-leche-bebes.html): Alergia a la proteína de la leche de vaca en bebés y chicos: formas, síntomas, cómo se diagnostica y por qué no conviene sacar la leche sin consultar.
+- [¿Soy alérgico a la penicilina?](https://www.alergiaborthaburu.com.ar/nota-alergia-penicilina.html): Alergia a la penicilina: por qué la mayoría de las personas etiquetadas no lo son, por qué conviene estudiarlo y cómo se hace.
+- [Alergia al látex](https://www.alergiaborthaburu.com.ar/nota-alergia-latex.html): Alergia al látex: dónde está, quiénes tienen más riesgo, síntomas y cómo se estudia.
+- [Espirometría: qué es y cómo prepararse](https://www.alergiaborthaburu.com.ar/nota-espirometria.html): Espirometría: para qué sirve, cómo se hace, qué es la prueba con broncodilatador y cómo prepararse.
+- [Inmunoterapia sublingual](https://www.alergiaborthaburu.com.ar/nota-inmunoterapia-sublingual.html): Inmunoterapia sublingual para la alergia: qué es, para quién puede servir, cómo se toma y cuánto dura.
+- [Infecciones que se repiten: ¿y las defensas?](https://www.alergiaborthaburu.com.ar/nota-inmunodeficiencias.html): Inmunodeficiencias: qué son, señales de alarma en chicos y adultos y cuándo pedir una consulta con inmunología.
+- [Notas](https://www.alergiaborthaburu.com.ar/notas.html): Notas con fuentes sobre rinitis, conjuntivitis, anafilaxia, alergia a la leche y a la penicilina, espirometría, inmunoterapia y defensas.
 
 ## Optional
 

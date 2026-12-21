@@ -300,7 +300,7 @@ figcaption a{color:inherit}
   .enc .ancho{height:auto;flex-wrap:wrap;gap:0;padding-top:12px}
   .enc .logo{flex:1}
   .enc nav{order:3;width:100%;margin:10px 0 0;border-top:1px solid var(--linea)}
-  .nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:0 14px;width:100%;margin:0;padding:4px 0 6px;overflow:visible;border:0}
+  .nav{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:0 14px;width:100%;margin:0;padding:4px 0 6px;overflow:visible;border:0}
   .nav a{display:inline-block;padding:10px 0 6px;font-size:16px}
   .flotante{display:grid;place-items:center;position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:var(--marca);color:#fff;z-index:20;box-shadow:0 3px 12px rgba(22,25,31,.3)}
   .flotante svg{width:28px;height:28px}
@@ -411,3 +411,18 @@ figcaption a{color:inherit}
 @media print{.menu-turnos{display:none}}
 @media (prefers-reduced-motion:reduce){.menu-turnos{transition:none}}
 .menu-turnos:not([open]) nav{display:none}
+
+/* Notas */
+.nota-cuerpo{margin:30px 0 26px}
+.nota-cuerpo h2{font-size:27px;margin:30px 0 8px}
+.nota-cuerpo h2:first-child{margin-top:0}
+.nota-cuerpo p + p,.nota-cuerpo ul + p,.nota-cuerpo p + ul{margin-top:10px}
+.nota-cuerpo ul{margin:0;padding-left:22px}
+.nota-cuerpo li + li{margin-top:4px}
+.notas-lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;border-top:1px solid var(--texto)}
+.notas-lista a{display:block;padding:16px 0 18px;border-bottom:1px solid var(--linea);color:var(--texto);text-decoration:none;height:100%}
+.notas-lista b{display:block;font:400 23px/1.2 var(--serif);margin-bottom:6px}
+.notas-lista span{font-size:15px;color:var(--texto-suave);display:block}
+.notas-lista a:hover b{color:var(--marca);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+@media (max-width:900px){.notas-lista{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:370px){.nav{gap:0 8px}.nav a{font-size:14px}}

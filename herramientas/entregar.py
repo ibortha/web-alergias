@@ -36,7 +36,8 @@ with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as f:
 print(z.name, z.stat().st_size // 1024, 'KB')
 
 # ---------- Hoja para los médicos ----------
-PAGS = [p.stem for p in sorted(W.glob('alergia-*.html'))] + ['estudios', 'preguntas', 'antes-de-venir', 'escuela', 'colegas']
+BOR = R / 'borradores'
+PAGS = [p.stem for p in sorted(W.glob('alergia-*.html'))] + [p.stem for p in sorted(W.glob('nota-*.html'))] + [p.stem for p in sorted(BOR.glob('nota-*.html'))] + ['estudios', 'preguntas', 'antes-de-venir', 'escuela', 'colegas']
 TITULO = {'estudios': 'Estudios y tratamientos', 'preguntas': 'Preguntas frecuentes', 'antes-de-venir': 'Antes de venir', 'escuela': 'Alergia y escuela', 'colegas': 'Para colegas'}
 
 def limpio(s):
@@ -80,7 +81,8 @@ def campo(q, t):
 datos = ''.join(f'<h2>{t}</h2>' + ''.join(campo(*q) for q in qs) for t, qs in DATOS)
 textos = ''
 for i, a in enumerate(PAGS):
-    s = (W / f'{a}.html').read_text(encoding='utf-8'); t = TITULO.get(a) or h1(s)
+    p = W / f'{a}.html'; borrador = not p.exists(); p = BOR / f'{a}.html' if borrador else p
+    s = p.read_text(encoding='utf-8'); t = TITULO.get(a) or h1(s) + (' (borrador, no está en la web)' if borrador else '')
     textos += f'''<details class="tx" data-t="{html.escape(t)}"><summary><span>{t}</span><em></em></summary>
 <div class="cuerpo">{limpio(s)}</div>
 <fieldset class="q rev"><legend>{t}: ¿está bien?</legend><div class="ops"><label><input type="radio" name="t{i}" value="Aprobado"> Aprobado</label><label><input type="radio" name="t{i}" value="Corregir"> Hay que corregir</label></div>

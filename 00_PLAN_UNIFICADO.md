@@ -175,4 +175,5 @@ El detalle está en `Plan-Redes-y-Consultorio.html`. Se edita en `herramientas/p
 - **De usted**, en la web y en todo lo institucional. Los textos de redes y los mensajes de WhatsApp de `Plan-Redes-y-Consultorio.html` todavía están de vos: hay que pasarlos antes de usarlos.
 - **Médicos:** nombre completo y «Dr.» adelante: Dr. Pedro H. Borthaburu, Dr. Eduardo Bacigaluppi, Dr. Héctor Suli.
 - **TPPC** es el Test de Provocación Progresiva y Controlada, para medicamentos. No es la prueba en la piel, que se llama testificación.
+- **Notas:** sin «venga a ver al Dr.» en el texto ni teléfono junto a comentarios de tratamientos (AMA, art. 326). Se puede decir que fueron revisadas por los médicos solo después de que las aprueben en `Para-los-medicos.html`.
 - `probar.py` avisa si en la web aparece un «vos» o un médico sin «Dr.».

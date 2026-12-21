@@ -3,6 +3,7 @@ Los textos están en contenido.py. Páginas, sitemap, robots, llms y .htaccess s
 import json, pathlib, re, html as H, io, zipfile
 from PIL import Image
 from contenido import *
+from notas import NOTAS, CATEGORIAS
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 WEB, HER = RAIZ / 'web', RAIZ / 'herramientas'
@@ -20,7 +21,7 @@ EMAIL = 'administracion@alergiaborthaburu.com.ar'
 MAPS = 'https://maps.app.goo.gl/Tep4sPv8nu4Ssda49'
 NOMBRE = 'Consultorio de Alergias Borthaburu'
 ICONO_WA = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>'
-NAV = [('alergias.html', 'Alergias'), ('estudios.html', 'Estudios'), ('medicos.html', 'Médicos'),
+NAV = [('alergias.html', 'Alergias'), ('estudios.html', 'Estudios'), ('notas.html', 'Notas'), ('medicos.html', 'Médicos'),
        ('turnos.html', 'Turnos'), ('preguntas.html', 'Preguntas'), ('como-llegar.html', 'Cómo llegar')]
 MAPA = (HER / 'mapa.svg').read_text(encoding='utf-8')
 RUTAS = json.loads((HER / 'mapa-rutas.json').read_text(encoding='utf-8'))
@@ -202,7 +203,7 @@ f'''<div class="ancho inicio">
 <p class="fuentes">Los meses son aproximados para Buenos Aires y cambian con el clima. Fuente: <a href="{INTRAMED[1]}">IntraMed</a>.</p>
 <div class="cuando-pasa"><h2>¿Cuándo le pasa?</h2>
 <ul>{"".join(f'<li><a href="{NOM[i]["arch"]}">{t}</a></li>' for t, i in CUANDO)}</ul>
-<p class="chico">También puede <a href="alergias.html#por-sintoma">buscar por síntoma</a>.</p></div>
+<p class="chico">También puede <a href="alergias.html#por-sintoma">buscar por síntoma</a> o leer las <a href="notas.html">notas</a>.</p></div>
 </section>
 </div>''', 'Inicio', ld({"@context": "https://schema.org", "@graph": [CLINICA, {"@type": "WebSite", "name": NOMBRE, "url": BASE, "inLanguage": "es-AR"}]}))
 
@@ -417,6 +418,47 @@ f'''<div class="ancho pagina">
 </div>
 </div>''', 'Cómo llegar')
 
+# ---------------- Notas ----------------
+PUB = [n for n in NOTAS if n.get('publicar', True)]
+for n in NOTAS: n['arch'] = f'nota-{n["id"]}.html'; CTA[n['arch']] = n['cta']
+CTA['notas.html'] = ('¿No encuentra lo que busca?', 'Saque un turno y consúltelo')
+
+def cuerpo_nota(n, sig):
+    fuentes = ' · '.join(f'<a href="{u}">{t}</a>' for t, u in n['f'])
+    urg = f'<div class="aviso"><b>Es una urgencia.</b> {ANAFILAXIA}</div>' if n.get('urg') else ''
+    secc = NL.join(f'<h2>{t}</h2>{c}' for t, c in n['s'])
+    seguir = f'<p class="siguiente">Siga con <a href="{sig["arch"]}">{sig["t"]}</a></p>' if sig else ''
+    return f'''<article class="ancho pagina">
+<p class="migas"><a href="notas.html">Notas</a> / {n["cat"]}</p>
+<div class="titulo"><h1>{n["t"]}</h1><div><p>{n["b"]}</p>{cta(n["arch"])}</div></div>
+{urg}
+<div class="prosa nota-cuerpo">
+{secc}
+</div>
+<p class="fuentes">Fuentes: {fuentes}. Actualizado el {FECHA_LARGA}. No reemplaza la consulta.</p>
+{seguir}
+</article>'''
+
+for i, n in enumerate(PUB):
+    pagina(n['arch'], f'{n["t"]} · {NOMBRE}', n['desc'], cuerpo_nota(n, PUB[(i + 1) % len(PUB)]), n['t'],
+        ld({"@context": "https://schema.org", "@type": "MedicalWebPage", "headline": n['t'], "description": n['desc'], "url": url(n['arch']),
+            "inLanguage": "es-AR", "datePublished": FECHA, "dateModified": FECHA, "author": {"@id": BASE + "#consultorio"}, "publisher": CLINICA,
+            "citation": [u for _, u in n['f']]}), migas=[('notas.html', 'Notas')], seccion='notas.html')
+# Borradores: no van a la web, solo a la hoja de los médicos
+(RAIZ / 'borradores').mkdir(exist_ok=True)
+for n in NOTAS:
+    if not n.get('publicar', True):
+        (RAIZ / 'borradores' / n['arch']).write_text(f'<main>{cuerpo_nota(n, None)}</main>', encoding='utf-8', newline='\n')
+
+def item_nota(n): return f'<li><a href="{n["arch"]}"><b>{n["t"]}</b><span>{n["b"]}</span></a></li>'
+pagina('notas.html', f'Notas sobre alergia, asma e inmunología · {NOMBRE}',
+ 'Notas con fuentes sobre rinitis, conjuntivitis, anafilaxia, alergia a la leche y a la penicilina, espirometría, inmunoterapia y defensas.',
+f'''<div class="ancho pagina">
+<div class="titulo"><h1>Notas</h1><div><p>Explicaciones cortas sobre alergia, asma e inmunología, cada una con sus fuentes.</p>{cta("notas.html")}</div></div>
+{NL.join(f'<section class="notas-cat"><h2 class="sub-t">{c}</h2><ul class="notas-lista">{"".join(item_nota(n) for n in PUB if n["cat"] == c)}</ul></section>' for c in CATEGORIAS if any(n["cat"] == c for n in PUB))}
+<section class="notas-cat"><h2 class="sub-t">Por alergia</h2><ul class="notas-lista">{"".join(f'<li><a href="{a["arch"]}"><b>{a.get("titulo", a["n"])}</b><span>{a["t"]}</span></a></li>' for a in A)}</ul></section>
+</div>''', 'Notas')
+
 # ---------------- Legales ----------------
 def legal(arch, t, desc, cuerpo):
     pagina(arch, f'{t} · {NOMBRE}', desc, f'<div class="ancho pagina prosa legal"><h1>{t}</h1><p class="fuentes">Vigente desde el {FECHA_LARGA}.</p>{cta(arch)}{cuerpo}</div>', t)
@@ -501,7 +543,7 @@ cab = f'''# {NOMBRE}
 '''
 LEGALES = ('privacidad.html', 'terminos.html', 'creditos.html')
 def lista_md(ps): return NL.join(f'- [{c}]({url(a)}): {d}' for a, c, d, _ in ps)
-esal = [p for p in PAGINAS if p[0].startswith('alergia') or p[0] == 'escuela.html']
+esal = [p for p in PAGINAS if p[0].startswith(('alergia', 'nota-')) or p[0] in ('escuela.html', 'notas.html')]
 w('llms.txt', cab + '\n## El consultorio\n\n' + lista_md([p for p in PAGINAS if p not in esal and p[0] not in LEGALES]) +
   '\n\n## Alergias\n\n' + lista_md(esal) + '\n\n## Optional\n\n' + lista_md([p for p in PAGINAS if p[0] in LEGALES]) + '\n')
 w('llms-full.txt', cab + ''.join(f'\n---\n\nPágina: {url(a)}\n\n{t}\n' for a, c, d, t in PAGINAS if a not in LEGALES))

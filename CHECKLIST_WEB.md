@@ -14,6 +14,7 @@ Los textos se cambian en `herramientas/contenido.py`. Después se corre `python 
 | Velocidad | fotos WebP en dos tamaños con carga diferida, tipografías propias, compresión y caché |
 | Errores | páginas 404 y 500; las direcciones viejas (`Home.html`, `Practicas.html`) redirigen |
 | Páginas | Inicio, Alergias (por causa, síntoma y mes), 11 notas, Estudios (con la lista de alérgenos), Médicos, Turnos, Preguntas, Cómo llegar |
+| Notas | 11 notas con fuentes (rinitis, conjuntivitis, sinusitis, anafilaxia, angioedema, leche en bebés, penicilina, látex, espirometría, inmunoterapia, defensas). Se editan en `herramientas/notas.py`. EPOC está escrita pero sin publicar hasta que los médicos confirmen que la atienden: se activa sacando `publicar=False` |
 | Guías | Antes de venir (con hoja para imprimir), Alergia y escuela, Para colegas |
 | Contacto | formulario de 3 campos que abre WhatsApp, botón flotante en celular, mapa propio |
 | Legales | Privacidad (Ley 25.326), Términos, Créditos de fotos |

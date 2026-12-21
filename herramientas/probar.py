@@ -31,7 +31,7 @@ for p in sorted(W.glob('*.html')):
 # Trato de usted y nombres completos con Dr. (pedido del 21/12/2026)
 VOSEO = re.compile(r"\b(vos|sos|te|ti|tu|tus|\w+[áé]s|vivís|sentís|escribís|venís|decís|conseguís|pedí|escribí|vení|seguí|elegí|"
                    r"(?:llam|and|mir|prob|cont|avis|pregunt|consult|complet|anot|toc|busc|mand|dej|habl|junt|tra|le|hac)[áé])\b", re.I)
-SI = {'además', 'después', 'más', 'demás', 'jamás', 'interés', 'estrés', 'inglés', 'través', 'esté', 'raigrás', 'bebés', 'francés'}
+SI = {'además', 'después', 'más', 'demás', 'jamás', 'interés', 'estrés', 'inglés', 'través', 'esté', 'raigrás', 'bebés', 'francés', 'detrás', 'atrás'}
 for p in sorted(W.glob('*.html')) + [W / 'sitio.js', W / 'llms-full.txt']:
     s = p.read_text(encoding='utf-8')
     if p.suffix == '.html': s = re.sub(r'<svg.*?</svg>|(?:href|src|srcset|class|id|lang)="[^"]*"', ' ', s, flags=re.S)
