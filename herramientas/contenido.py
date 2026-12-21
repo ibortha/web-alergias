@@ -144,10 +144,9 @@ ESTUDIOS = [
 CUANDO = [('En primavera', 'pastos'), ('Al despertarme', 'acaros'), ('Cerca de un gato', 'mascotas'), ('De noche, con tos', 'asma'),
           ('Después de comer', 'alimentos'), ('Con un remedio', 'medicamentos'), ('En el trabajo', 'laboral'), ('Me salen ronchas', 'piel')]
 
-# Llamado a sacar turno en la bajada de cada página: (pregunta o entrada, acción).
-# En la portada, las notas y Turnos la acción no es link, porque el botón está justo abajo.
+# Llamado a sacar turno en la bajada de cada página, menos la portada: (pregunta o entrada, acción).
+# En las notas y en Turnos la acción no es link, porque el botón está justo abajo.
 CTA = {
- 'index.html': ('', 'Saque un turno y despeje sus dudas.'),
  'alergias.html': ('¿No sabe cuál es la suya?', 'Saque un turno y despeje sus dudas'),
  'alergia-pastos.html': ('¿Será el pasto?', 'Saque un turno y confírmelo.'),
  'alergia-platano.html': ('¿Alergia o resfrío?', 'Saque un turno y despeje la duda.'),

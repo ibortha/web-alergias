@@ -167,7 +167,6 @@ f'''<div class="ancho inicio">
 <span class="estado" data-estado>Lun, mar y jue de 9 a 18 · mié y vie de 9 a 12</span>
 <h1>Alergia e inmunología en Recoleta.</h1>
 <p class="bajada">Junín 1390, planta baja.</p>
-{cta("index.html", False)}
 <div class="botones">
 <a class="btn lleno" href="{WA}">{ICONO_WA}Pedir turno por WhatsApp</a>
 <a class="btn" href="estudios.html">Qué estudios hacemos</a>
