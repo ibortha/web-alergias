@@ -14,7 +14,7 @@
 ## El consultorio
 
 - [Inicio](https://www.alergiaborthaburu.com.ar/): Consultorio de alergia e inmunología en Junín 1390, Recoleta. Pruebas de alergia, espirometría y alergia a medicamentos. Turnos por WhatsApp.
-- [Estudios y tratamientos](https://www.alergiaborthaburu.com.ar/estudios.html): Pruebas de alergia en la piel, espirometría computada, alergia a medicamentos y contrastes, alergia laboral e inmunoterapia sublingual en Recoleta.
+- [Estudios y tratamientos](https://www.alergiaborthaburu.com.ar/estudios.html): Pruebas de alergia en la piel, análisis, espirometría, alergia a medicamentos e inmunoterapia sublingual en Recoleta. Lista de alérgenos que se estudian.
 - [Médicos](https://www.alergiaborthaburu.com.ar/medicos.html): Los médicos del Consultorio de Alergias Borthaburu, en Recoleta: Dr. Pedro H. Borthaburu, Dr. Eduardo Bacigaluppi y Dr. Héctor Suli.
 - [Turnos y horario](https://www.alergiaborthaburu.com.ar/turnos.html): Pida turno por WhatsApp al 11 3602 1480. Horario de atención, coberturas (OSDE y Omint) y qué traer a la consulta.
 - [Preguntas frecuentes](https://www.alergiaborthaburu.com.ar/preguntas.html): Turnos, coberturas, qué llevar, si hay que dejar el antialérgico antes de la prueba y cuándo una alergia es una urgencia.
@@ -24,10 +24,11 @@
 
 ## Alergias
 
-- [Alergias](https://www.alergiaborthaburu.com.ar/alergias.html): Guía de alergias en Buenos Aires: pólenes, ácaros, mascotas, medicamentos, alimentos, piel, asma, picaduras y trabajo. Por síntoma y por mes.
+- [Alergias](https://www.alergiaborthaburu.com.ar/alergias.html): Guía de alergias en Buenos Aires: pólenes, ácaros, hongos, mascotas, medicamentos, alimentos, piel, asma, picaduras y trabajo. Por síntoma y por mes.
 - [Pastos](https://www.alergiaborthaburu.com.ar/alergia-pastos.html): Alergia al polen de pastos en Buenos Aires: en qué meses aparece, cómo se nota, qué ayuda en casa y cómo se estudia.
 - [Plátano](https://www.alergiaborthaburu.com.ar/alergia-platano.html): Alergia al plátano de sombra en Buenos Aires: cuándo poliniza, cómo distinguirla de un resfrío y qué estudio la confirma.
 - [Ácaros](https://www.alergiaborthaburu.com.ar/alergia-acaros.html): Alergia a los ácaros del polvo: síntomas, qué cambiar en el dormitorio y cómo se confirma con una prueba en la piel.
+- [Hongos](https://www.alergiaborthaburu.com.ar/alergia-hongos.html): Alergia a los hongos de humedad: cómo se nota, dónde crece el moho en casa, qué ayuda y cómo se estudia.
 - [Gatos y perros](https://www.alergiaborthaburu.com.ar/alergia-mascotas.html): Alergia a gatos y perros: qué la provoca, por qué no hay razas hipoalergénicas y qué hacer si convive con uno.
 - [Medicamentos](https://www.alergiaborthaburu.com.ar/alergia-medicamentos.html): Reacciones a medicamentos y contrastes: cómo saber si es alergia, qué anotar y cómo se estudia en el consultorio.
 - [Alimentos](https://www.alergiaborthaburu.com.ar/alergia-alimentos.html): Alergia a alimentos: diferencia con la intolerancia, señales de urgencia, qué anotar antes de la consulta y cómo se estudia.

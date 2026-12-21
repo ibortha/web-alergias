@@ -59,9 +59,12 @@ DATOS = [
   ('M.N. del Dr. Pedro H. Borthaburu', 'texto'), ('M.N. del Dr. Eduardo Bacigaluppi', 'texto'), ('M.N. del Dr. Héctor Suli', 'texto'),
   ('¿Se escribe Héctor (con tilde) o Hector?', ['Héctor', 'Hector']), ('¿Los tres autorizan que se use su foto en la web?', ['Sí', 'No'])]),
  ('Qué atienden', [
-  ('¿Desde qué edad atienden?', 'texto'), ('¿Atienden alergia a alimentos?', ['Sí', 'No']), ('¿Atienden alergia a gatos y perros?', ['Sí', 'No']),
-  ('¿Atienden alergia a picaduras de abejas y avispas?', ['Sí', 'No']), ('¿Hacen la prueba del parche?', ['Sí', 'No']),
-  ('¿Hacen videoconsulta?', ['Sí', 'No']), ('Inmunoterapia: ¿cuál ofrecen y para qué alérgenos?', 'texto')]),
+  ('¿Desde qué edad atienden?', 'texto'), ('¿Hacen la prueba del parche?', ['Sí', 'No']),
+  ('¿Hacen videoconsulta?', ['Sí', 'No']), ('Inmunoterapia sublingual: ¿para qué alérgenos?', 'texto'),
+  ('La lista de alérgenos está en el texto «Estudios y tratamientos». ¿Hay que sumar o sacar alguno?', 'texto')]),
+ ('Enfermedades que atienden', [(f'¿Atienden {x}?', ['Sí', 'No']) for x in (
+  'rinitis y conjuntivitis alérgica', 'asma, tos o broncoespasmo de origen alérgico', 'urticaria y angioedema', 'dermatitis atópica y de contacto', 'alergia a alimentos',
+  'alergia a medicamentos', 'alergia a picaduras de insectos', 'anafilaxia (estudio y prevención)', 'inmunodeficiencias')] + [('¿Falta alguna?', 'texto')]),
  ('Turnos', [
   ('El horario es lunes, martes y jueves de 9 a 18, miércoles y viernes de 9 a 12. ¿Está bien?', ['Sí', 'No']),
   ('Coberturas: OSDE y Omint. ¿Hay que sumar o sacar alguna?', 'texto'), ('¿Qué hacen los feriados?', 'texto')]),
@@ -105,7 +108,7 @@ button{font:600 17px/1.2 "Source Sans 3",sans-serif;min-height:46px;padding:10px
 @media print{.barra,#manual{display:none}body{background:#fff;font-size:11pt}main{padding:0}.cuerpo{background:none;padding:0}.q{break-inside:avoid}}
 '''
 js = r'''
-var K='borthaburu-revision',$=function(s,b){return Array.from((b||document).querySelectorAll(s))};
+var K='borthaburu-revision-2',$=function(s,b){return Array.from((b||document).querySelectorAll(s))};
 function id(e){return e.type==='radio'?e.name:e.id}
 function leer(){try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return {}}}
 var est=leer();

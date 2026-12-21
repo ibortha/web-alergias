@@ -15,6 +15,10 @@ IGG = ('AAAAI: el mito de los paneles de IgG, en inglés', 'https://www.aaaai.or
 DEFENSAS = ('Fundación Jeffrey Modell: señales de inmunodeficiencia primaria', 'https://res.cloudinary.com/info4pi/image/upload/v1777039811/JMF_10_Signs_SPANISH_Illustrated_77edcf2b64.pdf')
 ESCUELA = ('MedlinePlus: asma y la escuela', 'https://medlineplus.gov/spanish/ency/patientinstructions/000019.htm')
 
+MOHO = ('MedlinePlus: alergias, asma y mohos', 'https://medlineplus.gov/spanish/ency/patientinstructions/000488.htm')
+EPA = ('Agencia de Protección Ambiental de Estados Unidos: el moho y la salud', 'https://espanol.epa.gov/cai/el-moho-y-la-salud')
+SAP = ('Sociedad Argentina de Pediatría: reacciones a betalactámicos', 'https://sap.org.ar/docs/publicaciones/archivosarg/2019/v117n1a32.pdf')
+
 ANAFILAXIA = 'Si aparece falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo, es una urgencia: llame al 107 o vaya a la guardia más cercana. No espere a que se pase.'
 
 ALERGIAS = [
@@ -25,7 +29,7 @@ ALERGIAS = [
   s=[('Cuándo aparece', '<p>En Buenos Aires las gramíneas polinizan desde fines de septiembre hasta principios de enero. Las fechas se corren según cómo vino el invierno y cuánto llovió.</p><p>El viento y el tiempo seco levantan polen. La lluvia limpia el aire y suele dar un respiro.</p>'),
      ('Cómo se nota', '<ul><li>Estornudos en serie y picazón de nariz</li><li>Agüita o nariz tapada</li><li>Ojos rojos, que pican y lagrimean</li><li>En algunas personas, tos, chillido en el pecho o falta de aire</li></ul>'),
      ('Qué ayuda', '<ul><li>Ventilar un rato corto y cerrar los días de viento</li><li>Viajar con las ventanillas cerradas</li><li>Que otra persona corte el pasto</li><li>Bañarse y cambiarse de ropa al volver de la plaza</li></ul>'),
-     ('Cómo se estudia', '<p>Con la consulta y una <a href="estudios.html">prueba en la piel</a> que incluye pólenes de pastos. Si hay síntomas en el pecho, el médico puede sumar una espirometría.</p>')],
+     ('Cómo se estudia', '<p>Con la consulta y una <a href="estudios.html">prueba en la piel</a> que incluye pólenes de raigrás (Lolium), Poa y festucas. Si hay síntomas en el pecho, el médico puede sumar una espirometría.</p>')],
   f=[INTRAMED]),
  dict(id='platano', n='Plátano', sub='El árbol de las veredas porteñas', cuando='Por temporada', meses='8:1,9:3,10:2',
   alt='Calle de Colegiales, en Buenos Aires, cubierta por plátanos a los dos lados',
@@ -34,7 +38,7 @@ ALERGIAS = [
   s=[('Cuándo aparece', '<p>El plátano empieza a polinizar a fines de agosto. Lo más fuerte es septiembre, y según el año sigue en octubre. Es uno de los árboles más comunes en las veredas de la Ciudad, así que es difícil esquivarlo.</p>'),
      ('¿Alergia o resfrío?', '<ul><li>El resfrío suele irse en una o dos semanas. La alergia sigue mientras hay polen.</li><li>La alergia pica: nariz, ojos, paladar. El resfrío, casi nunca.</li><li>La fiebre no es de la alergia.</li><li>Si le pasa todos los años en la misma época, vale la pena estudiarlo.</li></ul>'),
      ('Qué ayuda', '<ul><li>Anteojos de sol en la calle</li><li>Lavarse la cara y las manos al llegar</li><li>No secar la ropa afuera los días de viento</li><li>Consultar antes de la temporada, no en el peor momento</li></ul>'),
-     ('Cómo se estudia', '<p>Con la consulta y una <a href="estudios.html">prueba en la piel</a>. Que le moleste la pelusa no alcanza para saber que es alergia al plátano: puede irritar a cualquiera.</p>')],
+     ('Cómo se estudia', '<p>Con la consulta y una <a href="estudios.html">prueba en la piel</a>. Que le moleste la pelusa no alcanza para saber que es alergia al plátano: puede irritar a cualquiera.</p><p>También se estudian el tilo y otros árboles, de floración temprana y tardía. Vea <a href="estudios.html#alergenos">la lista completa</a>.</p>')],
   f=[INTRAMED, HERALD]),
  dict(id='acaros', n='Ácaros', sub='Polvo de la casa', cuando='Todo el año', meses='todo',
   alt='Ácaro del polvo visto con mucho aumento sobre una tela',
@@ -45,14 +49,23 @@ ALERGIAS = [
      ('Qué ayuda', '<ul><li>Fundas antiácaros en colchón y almohada</li><li>Lavar la ropa de cama una vez por semana con agua caliente, de 54 a 60 °C</li><li>Sacar alfombras y peluches del dormitorio</li><li>Trapo húmedo en vez de plumero</li><li>Ventilar y bajar la humedad</li></ul><p>Haga varias juntas, empezando por la cama.</p>'),
      ('Cómo se estudia', '<p>Con la consulta y una <a href="estudios.html">prueba en la piel</a>. Conviene confirmarlo antes de gastar en fundas y aparatos.</p>')],
   f=[POLVO]),
- dict(id='mascotas', n='Gatos y perros', sub='Mascotas', cuando='Todo el año', meses='todo',
+ dict(id='hongos', n='Hongos', sub='Humedad y moho', cuando='Todo el año', meses='todo', titulo='Hongos y humedad',
+  alt='Mandarina cubierta de moho blanco y verde, entre otras sanas',
+  t='El moho larga esporas que no se ven y flotan en el aire. Crece donde hay humedad: el baño, el lavadero, una pared con filtración.',
+  desc='Alergia a los hongos de humedad: cómo se nota, dónde crece el moho en casa, qué ayuda y cómo se estudia.',
+  s=[('Dónde están', '<p>Adentro, en baños, lavaderos, sótanos y paredes húmedas. También en alfombras, libros, peluches o empapelados que tomaron humedad.</p><p>Afuera, en la tierra, las hojas caídas y las plantas mojadas.</p>'),
+     ('Cómo se nota', '<ul><li>Estornudos y agüita en la nariz</li><li>Ojos rojos</li><li>A veces, sarpullido</li><li>En personas con <a href="alergia-asma.html">asma</a>, puede disparar un ataque</li></ul><p>El moho también irrita la nariz, los ojos y la garganta de quien no es alérgico. Por eso conviene estudiarlo.</p>'),
+     ('Qué ayuda', '<ul><li>Arreglar la pérdida o la filtración: sin humedad, el moho no crece</li><li>Secar lo que se mojó dentro de las 24 a 48 horas</li><li>Lavar el moho de azulejos y superficies duras con agua y detergente, y secar bien</li><li>Usar el extractor o ventilar después de bañarse</li><li>No dejar ropa ni toallas mojadas amontonadas</li><li>Que otra persona junte las hojas secas</li></ul>'),
+     ('Cómo se estudia', '<p>Con la consulta y una <a href="estudios.html">prueba en la piel</a>. Se estudian Alternaria, Cladosporium, Aspergillus, Penicillium, Fusarium, Mucor y Rhizopus.</p>')],
+  f=[MOHO, EPA]),
+ dict(id='mascotas', n='Gatos y perros', sub='Mascotas y otros animales', cuando='Todo el año', meses='todo',
   alt='Gato naranja y blanco asomado a una ventana',
   t='El problema no es el pelo: son proteínas de la piel y la saliva. Por eso raparlo no lo resuelve.',
   desc='Alergia a gatos y perros: qué la provoca, por qué no hay razas hipoalergénicas y qué hacer si convive con uno.',
   s=[('Qué la provoca', '<p>Proteínas que están en la caspa, la saliva y la orina del animal. Se pegan al pelo, a los sillones y a la ropa. Los gatos suelen dar más alergia que los perros.</p><p>No hay razas de verdad hipoalergénicas, aunque algunas pierdan menos pelo.</p>'),
      ('Cómo se nota', '<ul><li>Estornudos, ojos rojos o picazón cerca del animal</li><li>Ronchas donde el animal lamió o rasguñó</li><li>Tos o chillido en el pecho en una casa con gatos</li></ul>'),
      ('Si vive con uno', '<ul><li>Que no entre al dormitorio</li><li>Lavarse las manos después de tocarlo</li><li>Menos alfombras y telas en la casa</li><li>Aspirar y ventilar seguido</li></ul><p>Antes de pensar en regalarlo, confirme que la alergia sea a él. Puede ser a los ácaros.</p>'),
-     ('Cómo se estudia', '<p>Con la consulta y una <a href="estudios.html">prueba en la piel</a> con extractos de gato y de perro.</p>')],
+     ('Cómo se estudia', '<p>Con la consulta y una <a href="estudios.html">prueba en la piel</a> con extractos de gato y de perro. También se estudia la alergia a caballo, conejo, cobayo y plumas.</p>')],
   f=[('Mayo Clinic: alergia a las mascotas', 'https://www.mayoclinic.org/es/diseases-conditions/pet-allergy/symptoms-causes/syc-20352192'),
      ('Academia Americana de Pediatría: mascotas', 'https://www.healthychildren.org/Spanish/health-issues/conditions/allergies-asthma/Paginas/When-Pets-Are-the-Problem.aspx')]),
  dict(id='medicamentos', n='Medicamentos', sub='Y medios de contraste', cuando='En cualquier momento', meses='', urg=True,
@@ -62,7 +75,7 @@ ALERGIAS = [
   s=[('¿Fue alergia?', '<p>No siempre. Un dolor de panza por un antibiótico suele ser un efecto adverso, no una alergia. Y hay ronchas que aparecen durante una infección y no por el remedio.</p><p>Cargar toda la vida con un «soy alérgico» sin estudiar puede dejar a la persona sin el mejor tratamiento. Con la penicilina es muy común: en Estados Unidos, más de 9 de cada 10 personas que dicen ser alérgicas no lo son.</p>'),
      ('Cómo se nota', '<ul><li>Ronchas o sarpullido, enseguida o varias horas después</li><li>Picazón</li><li>Hinchazón de cara o labios</li><li>En los casos graves, falta de aire o desmayo</li></ul>'),
      ('Qué anotar', '<ul><li>Nombre del remedio y dosis</li><li>Para qué lo tomaba</li><li>Cuánto tardó en aparecer la reacción</li><li>Qué otros remedios tomaba</li><li>Fotos de la piel, si sacó</li></ul><p>Si le tienen que hacer un estudio con contraste y ya tuvo una reacción, avise antes.</p>'),
-     ('Cómo se estudia', '<p>Lo más importante es la historia: qué pasó y en qué orden. Según el caso, el médico pide análisis (IgE total, IgE específicas, TDBH) u otras pruebas. No pruebe en su casa a ver si le vuelve a pasar.</p>')],
+     ('Cómo se estudia', '<p>Lo más importante es la historia: qué pasó y en qué orden. Según el caso, el médico pide <a href="estudios.html">análisis de sangre</a> o un Test de Provocación Progresiva y Controlada (TPPC), que se hace bajo control médico. No pruebe en su casa a ver si le vuelve a pasar.</p>')],
   f=[('MedlinePlus: alergias a medicamentos', 'https://medlineplus.gov/spanish/ency/article/000819.htm'), ('NIH: alergias a medicamentos', 'https://salud.nih.gov/articulo/alergias-a-medicamentos'), PENICILINA]),
  dict(id='alimentos', n='Alimentos', sub='Chicos y grandes', cuando='En cualquier momento', meses='', urg=True,
   alt='Tabla con almendras, castañas de cajú, nueces, maníes y pistachos',
@@ -71,7 +84,7 @@ ALERGIAS = [
   s=[('¿Alergia o intolerancia?', '<p>En la alergia participa el sistema inmunitario, y a veces alcanza con una cantidad mínima. La intolerancia, como la de la lactosa, es un problema para digerir: molesta, pero se maneja distinto.</p>'),
      ('Cómo se nota', '<ul><li>Ronchas o picazón al rato de comer</li><li>Hinchazón de labios o párpados</li><li>Picazón en la boca con algunas frutas</li><li>Vómitos o dolor de panza</li></ul><p>En chicos, las reacciones graves suelen ser por maní, frutos secos, pescado, mariscos o leche.</p>'),
      ('Qué anotar', '<ul><li>Qué comió, con la marca si era envasado</li><li>Cuánto tardó en aparecer</li><li>Cuánto duró</li><li>Si había hecho ejercicio, o tomado alcohol o algún remedio</li></ul>'),
-     ('Cómo se estudia', '<p>Con la consulta, <a href="estudios.html">pruebas en la piel</a> y análisis cuando hacen falta. Un resultado positivo solo no alcanza para sacar un alimento: se lee junto con lo que le pasó. No le saque alimentos a un chico por su cuenta.</p><p>Los paneles de IgG que prometen decirle qué alimentos le caen mal no sirven para esto: tener IgG a lo que uno come es normal.</p>')],
+     ('Cómo se estudia', '<p>Con la consulta, <a href="estudios.html">pruebas en la piel</a> y análisis cuando hacen falta. Un resultado positivo solo no alcanza para sacar un alimento: se lee junto con lo que le pasó. No le saque alimentos a un chico por su cuenta.</p><p>Se estudian leche, huevo, trigo, maíz, soja, maní, pescado, mariscos y otros. <a href="estudios.html#alergenos">Ver la lista</a>.</p><p>Los paneles de IgG que prometen decirle qué alimentos le caen mal no sirven para esto: tener IgG a lo que uno come es normal.</p>')],
   f=[MAYO_ANA, ALIM, IGG]),
  dict(id='laboral', n='Laboral', sub='Lo que aparece en el trabajo', cuando='En cualquier momento', meses='',
   alt='Manos amasando harina sobre una tabla de madera',
@@ -98,25 +111,25 @@ ALERGIAS = [
   t='Los bronquios se inflaman y se cierran. En muchas personas lo dispara una alergia, y saber cuál ayuda a prevenir.',
   desc='Asma y alergia: síntomas, qué dispara los ataques, señales de urgencia y para qué sirve la espirometría.',
   s=[('Cómo se nota', '<ul><li>Tos, muchas veces de noche</li><li>Silbido al respirar</li><li>Pecho apretado</li><li>Falta de aire al correr o subir escaleras</li></ul><p>A veces la tos es el único síntoma. Entre un ataque y otro puede sentirse bien.</p>'),
-     ('Qué la dispara', '<ul><li><a href="alergia-acaros.html">Ácaros</a>, <a href="alergia-pastos.html">pólenes</a>, <a href="alergia-mascotas.html">mascotas</a> y hongos</li><li>Resfríos y otros virus</li><li>Humo de cigarrillo</li><li>Aire frío y ejercicio</li><li>Sustancias del <a href="alergia-laboral.html">trabajo</a></li><li>En algunas personas, la aspirina y otros antiinflamatorios</li></ul>'),
+     ('Qué la dispara', '<ul><li><a href="alergia-acaros.html">Ácaros</a>, <a href="alergia-pastos.html">pólenes</a>, <a href="alergia-mascotas.html">mascotas</a> y <a href="alergia-hongos.html">hongos</a></li><li>Resfríos y otros virus</li><li>Humo de cigarrillo</li><li>Aire frío y ejercicio</li><li>Sustancias del <a href="alergia-laboral.html">trabajo</a></li><li>En algunas personas, la aspirina y otros antiinflamatorios</li></ul>'),
      ('Cómo se estudia', '<p>Con la consulta y una <a href="estudios.html">espirometría</a>, que mide cómo sale el aire. Si se sospecha alergia, se suma la prueba en la piel.</p>'),
      ('Lo que no conviene', '<ul><li>Dejar el tratamiento de todos los días porque se siente bien</li><li>Vivir a fuerza de inhalador de rescate sin consultar</li><li>Suspender el inhalador antes de un estudio sin preguntar</li></ul>')],
   f=[('MedlinePlus: asma', 'https://medlineplus.gov/spanish/ency/article/000141.htm')]),
- dict(id='picaduras', n='Picaduras', sub='Abejas, avispas, mosquitos', cuando='Sobre todo en verano', meses='', urg=True, inicio=False, titulo='Picaduras de insectos',
+ dict(id='picaduras', n='Picaduras', sub='Abejas, avispas, mosquitos', cuando='Sobre todo en verano', meses='', urg=True, titulo='Picaduras de insectos',
   alt='Avispa vista de cerca sobre un borde amarillo',
   t='Que se hinche donde picó es lo esperable. Otra cosa es que aparezca algo lejos de la picadura.',
   desc='Picaduras de abejas, avispas y mosquitos: qué reacción es normal, cuándo es alergia, qué hacer en el momento y cuándo ir a la guardia.',
   s=[('¿Normal o alergia?', '<p>Dolor, picazón e hinchazón en el lugar son una reacción común, aunque moleste varios días.</p><p>Ronchas por todo el cuerpo, vómitos, mareo, hinchazón de cara o falta de aire ya son una reacción general. Es una urgencia.</p>'),
      ('Qué hacer', '<ul><li>Si quedó el aguijón, sáquelo raspando con una tarjeta, sin apretarlo con una pinza</li><li>Lavar con agua y jabón</li><li>Hielo envuelto en un trapo, de a 10 minutos</li><li>Sacarse los anillos si la picadura es en la mano</li></ul><p>Si un médico ya le indicó adrenalina por una reacción anterior, úsela enseguida y después llame al 107.</p>'),
      ('Cómo evitarlas', '<ul><li>No andar descalzo en el pasto</li><li>Tapar las gaseosas y los vasos afuera</li><li>No usar perfume si va al campo</li><li>Alejarse despacio, sin manotear</li></ul>'),
-     ('Cuándo consultar', '<p>Si tuvo una reacción general por una abeja o una avispa, aunque se haya pasado, tiene que ver a un alergista. Anote qué insecto fue, cuánto tardó y qué sintió.</p>')],
+     ('Cuándo consultar', '<p>Si tuvo una reacción general por una abeja o una avispa, aunque se haya pasado, tiene que ver a un alergista. Anote qué insecto fue, cuánto tardó y qué sintió.</p><p>Se estudia la alergia a abeja, avispa, hormiga y mosquito.</p>')],
   f=[PICADURAS]),
 ]
 
 SINTOMAS = [
- ('Estornudos, nariz tapada, agüita', 'Rinitis alérgica', ['pastos', 'platano', 'acaros', 'mascotas']),
+ ('Estornudos, nariz tapada, agüita', 'Rinitis alérgica', ['pastos', 'platano', 'acaros', 'hongos', 'mascotas']),
  ('Ojos rojos que pican y lagrimean', 'Conjuntivitis alérgica', ['pastos', 'platano', 'mascotas']),
- ('Tos, chillido en el pecho, falta de aire', 'Asma', ['asma', 'acaros', 'pastos', 'mascotas', 'laboral']),
+ ('Tos, chillido en el pecho, falta de aire', 'Asma', ['asma', 'acaros', 'hongos', 'pastos', 'mascotas', 'laboral']),
  ('Ronchas que van y vienen', 'Urticaria. Si se hincha la piel, angioedema', ['piel', 'medicamentos', 'alimentos']),
  ('Piel seca, roja y que pica, sobre todo en chicos', 'Dermatitis atópica', ['piel']),
  ('Piel irritada donde algo la tocó', 'Dermatitis de contacto', ['piel', 'laboral']),
@@ -127,17 +140,35 @@ SINTOMAS = [
 ESTUDIOS = [
  ('Consulta de alergia e inmunología', 'Todo empieza acá. Usted cuenta qué le pasa, cuándo y desde cuándo, y el médico decide si hace falta algún estudio.',
   [('Qué traer', 'Los estudios que tenga y la lista de remedios que toma. <a href="antes-de-venir.html">Lista completa</a>.')], None, ''),
- ('Pruebas de alergia en la piel', 'Se ponen gotas de distintos alérgenos en el antebrazo y se hace una punción muy superficial. Si es alérgico, aparece una roncha chica en ese punto. También se llama prick test o TPPC.',
+ ('Pruebas de alergia en la piel', 'Se ponen gotas de distintos alérgenos en el antebrazo y se hace una punción muy superficial. Si es alérgico, aparece una roncha chica en ese punto. También se llama testificación.',
   [('Resultado', 'A los 15 o 20 minutos.'),
    ('Antes', 'Los antialérgicos pueden tapar el resultado. El médico le dice cuáles dejar y cuántos días. No suspenda nada por su cuenta.')], 'prueba-piel', 'Prueba de alergia en el antebrazo con un aplicador plástico'),
+ ('Análisis de sangre', 'Completan lo que muestran la consulta y la prueba en la piel. El médico pide los que hacen falta.',
+  [('IgE total', 'Mide la cantidad total de IgE, el anticuerpo de la alergia.'), ('IgE específica', 'Busca la IgE contra un alérgeno en particular.'),
+   ('TDBH', 'Test de Degranulación de Basófilos. Mira en el laboratorio cómo reaccionan unas células de la sangre que participan en la alergia.')], None, ''),
  ('Alergia a medicamentos y contrastes', 'Si tuvo una reacción con un remedio, una anestesia o un contraste, se busca la causa y qué alternativas hay.',
-  [('Análisis', 'Según el caso, sangre: IgE total, IgE específicas, TDBH.'), ('Antes', '<a href="alergia-medicamentos.html">Qué anotar para la consulta</a>.')], None, ''),
+  [('TPPC', 'Test de Provocación Progresiva y Controlada. Se da el medicamento de a poco, bajo control médico, para ver si lo tolera. Lo indica el médico después de la consulta. Nunca lo intente en su casa.'), ('Antes', '<a href="alergia-medicamentos.html">Qué anotar para la consulta</a>.')], None, ''),
  ('Espirometría computada', 'Mide cuánto aire mueve y a qué velocidad. Sopla fuerte en una boquilla, usa un broncodilatador y repite. Sirve para estudiar el <a href="alergia-asma.html">asma</a> y otras causas de falta de aire.',
   [('Espera', 'Unos 15 minutos entre un soplido y otro.'), ('Antes', 'No suspenda los inhaladores por su cuenta: pregunte.')], 'espirometria', 'Una persona sopla en la boquilla de un espirómetro'),
  ('Alergia laboral', 'Para síntomas que aparecen o empeoran en el trabajo. Se buscan las sustancias que los provocan.',
   [('Qué traer', 'El nombre de los productos con los que trabaja. <a href="alergia-laboral.html">Más sobre alergia laboral</a>.')], None, ''),
- ('Inmunoterapia sublingual', 'Tratamiento que se pone debajo de la lengua, para algunos alérgenos del aire.',
+ ('Inmunoterapia sublingual', 'Tratamiento desensibilizante que se pone debajo de la lengua, para los alérgenos del aire más habituales.',
   [('Antes', 'Requiere diagnóstico médico. En la consulta se evalúa si es una opción para usted.')], None, ''),
+]
+
+# Alérgenos que se estudian, de las planillas de testificación: (grupo, cuáles, nota)
+ALERGENOS = [
+ ('Ácaros', 'Ácaros y polvo de casa', 'acaros'),
+ ('Animales', 'Perro, gato, caballo, conejo, cobayo y plumas', 'mascotas'),
+ ('Árboles', 'Plátano, tilo y otros, de floración temprana y tardía', 'platano'),
+ ('Pastos', 'Raigrás (Lolium), Poa y festucas', 'pastos'),
+ ('Malezas y otras plantas', 'Ambrosía, amarantáceas, Chenopodium y girasol', ''),
+ ('Hongos', 'Alternaria, Cladosporium, Aspergillus, Penicillium, Fusarium, Mucor y Rhizopus', 'hongos'),
+ ('Alimentos', 'Leche, huevo (clara y yema), trigo, maíz, soja, maní, chocolate, cítricos, tomate, frutilla, kiwi, banana, pescado, langostinos y mariscos', 'alimentos'),
+ ('Insectos', 'Abeja, avispa, hormiga, mosquito y cucaracha', 'picaduras'),
+ ('Látex', 'Guantes, globos y otros productos de goma', 'laboral'),
+ ('Medicamentos', 'Remedios y medios de contraste', 'medicamentos'),
+ ('Trabajo', 'Sustancias del lugar de trabajo', 'laboral'),
 ]
 
 # Accesos de la portada: cuándo le pasa -> nota
@@ -151,6 +182,7 @@ CTA = {
  'alergia-pastos.html': ('¿Será el pasto?', 'Saque un turno y confírmelo.'),
  'alergia-platano.html': ('¿Alergia o resfrío?', 'Saque un turno y despeje la duda.'),
  'alergia-acaros.html': ('¿Serán los ácaros?', 'Saque un turno y confírmelo.'),
+ 'alergia-hongos.html': ('¿Será la humedad?', 'Saque un turno y confírmelo.'),
  'alergia-mascotas.html': ('¿Será su mascota?', 'Saque un turno y confírmelo.'),
  'alergia-medicamentos.html': ('¿Le hizo mal un remedio?', 'Saque un turno y consúltelo.'),
  'alergia-alimentos.html': ('¿Le cae mal una comida?', 'Saque un turno y despeje la duda.'),
@@ -182,6 +214,7 @@ PREGUNTAS = [
   ('¿Dónde queda?', 'En Junín 1390, planta baja, entre Juncal y Peña, Recoleta. En <a href="como-llegar.html">Cómo llegar</a> está el mapa con el camino desde el subte.')]),
  ('Estudios', [
   ('¿Tengo que dejar el antialérgico antes de la prueba en la piel?', 'Casi siempre sí, porque tapa el resultado. Cuántos días antes depende del remedio: pregúntenos por el que toma. No deje otra medicación por su cuenta.'),
+  ('¿Qué alergias estudian?', 'Ácaros, animales, pólenes, hongos, alimentos, insectos, látex, medicamentos y sustancias del trabajo. En <a href="estudios.html#alergenos">Estudios</a> está la lista completa.'),
   ('¿Duele la prueba en la piel?', 'Es una punción muy superficial. Molesta un poco y, si da positivo, ese punto pica un rato.'),
   ('¿Para qué sirve la espirometría?', 'Mide cómo entra y sale el aire de los pulmones. Ayuda a estudiar el asma y otras causas de falta de aire.'),
   ('¿Desde qué edad se puede hacer la prueba en la piel?', 'No hay una edad mínima fija. En los más chiquitos se interpreta con más cuidado. Si el turno es para un chico, díganos la edad antes de reservar.'),

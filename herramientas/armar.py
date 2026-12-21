@@ -190,18 +190,19 @@ f'''<div class="ancho inicio">
 </div>''', 'Inicio', ld({"@context": "https://schema.org", "@graph": [CLINICA, {"@type": "WebSite", "name": NOMBRE, "url": BASE, "inLanguage": "es-AR"}]}))
 
 # ---------------- Alergias ----------------
-MESES_TXT = {'pastos': 'De fines de septiembre a principios de enero', 'platano': 'De fines de agosto a octubre', 'acaros': 'Todo el año', 'mascotas': 'Todo el año'}
+MESES_TXT = {'pastos': 'De fines de septiembre a principios de enero', 'platano': 'De fines de agosto a octubre', 'acaros': 'Todo el año', 'hongos': 'Todo el año', 'mascotas': 'Todo el año'}
 def enlaces(ids): return ', '.join(f'<a href="{NOM[i]["arch"]}">{NOM[i]["n"]}</a>' for i in ids)
 filas = NL.join(f'<tr><th scope="row">{s}</th><td>{d}</td><td>{enlaces(ids)}</td></tr>' for s, d, ids in SINTOMAS)
 grilla = NL.join(f'<li><a href="{a["arch"]}">{foto(a["id"], "", "(max-width:900px) 45vw, 280px")}<b>{a["n"]}</b><small>{a["cuando"]}</small></a></li>' for a in A)
 pagina('alergias.html', f'Alergias por causa y por síntoma · {NOMBRE}',
- 'Guía de alergias en Buenos Aires: pólenes, ácaros, mascotas, medicamentos, alimentos, piel, asma, picaduras y trabajo. Por síntoma y por mes.',
+ 'Guía de alergias en Buenos Aires: pólenes, ácaros, hongos, mascotas, medicamentos, alimentos, piel, asma, picaduras y trabajo. Por síntoma y por mes.',
 f'''<div class="ancho pagina">
 <div class="titulo"><h1>Alergias</h1>
 <div><p>Una alergia es una defensa que se equivoca: el cuerpo reacciona contra algo que a la mayoría no le hace nada, como un polen o un alimento. Lo primero es saber contra qué.</p>{cta("alergias.html")}</div></div>
 <ul class="grilla">
 {grilla}
 </ul>
+<p class="siguiente">¿Busca algo más puntual? <a href="estudios.html#alergenos">Todos los alérgenos que se estudian</a></p>
 <h2 class="sub-t" id="por-sintoma">Por síntoma</h2>
 <div class="tabla"><table>
 <thead><tr><th scope="col">Qué siente</th><th scope="col">Cómo se llama</th><th scope="col">Causas para mirar</th></tr></thead>
@@ -257,14 +258,21 @@ def estudio(t, d, x, f, alt):
     datos = ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in x)
     return f'<li class="estudio">\n<h2>{t}</h2>\n<div><p>{d}</p><dl>{datos}</dl></div>\n{fig}</li>'
 pagina('estudios.html', f'Estudios y tratamientos · {NOMBRE}',
- 'Pruebas de alergia en la piel, espirometría computada, alergia a medicamentos y contrastes, alergia laboral e inmunoterapia sublingual en Recoleta.',
+ 'Pruebas de alergia en la piel, análisis, espirometría, alergia a medicamentos e inmunoterapia sublingual en Recoleta. Lista de alérgenos que se estudian.',
 f'''<div class="ancho pagina">
 <div class="titulo"><h1>Estudios y tratamientos</h1>
 <div><p>Ningún estudio se hace sin consulta: el médico decide cuál corresponde en cada caso. Vea <a href="antes-de-venir.html">cómo prepararse</a>.</p>{cta("estudios.html")}</div></div>
 <ul class="estudios">
 {NL.join(estudio(*e) for e in ESTUDIOS)}
 </ul>
-<p class="fuentes">Fuentes: <a href="https://medlineplus.gov/spanish/ency/article/003519.htm">MedlinePlus, pruebas en la piel</a> · <a href="https://www.mayoclinic.org/es/tests-procedures/spirometry/about/pac-20385201">Mayo Clinic, espirometría</a>.</p>
+<h2 class="sub-t" id="alergenos">Qué alérgenos se estudian</h2>
+<p class="chico">El médico decide cuáles corresponden en su caso.</p>
+<div class="tabla alergenos"><table>
+<thead><tr><th scope="col">Grupo</th><th scope="col">Cuáles</th></tr></thead>
+<tbody>
+{NL.join(f'<tr><th scope="row">{f"""<a href="{NOM[i]['arch']}">{g}</a>""" if i else g}</th><td>{x}</td></tr>' for g, x, i in ALERGENOS)}
+</tbody></table></div>
+<p class="fuentes">Fuentes: <a href="https://medlineplus.gov/spanish/ency/article/003519.htm">MedlinePlus, pruebas en la piel</a> · <a href="https://www.mayoclinic.org/es/tests-procedures/spirometry/about/pac-20385201">Mayo Clinic, espirometría</a> · <a href="{SAP[1]}">{SAP[0]}</a>.</p>
 </div>''', 'Estudios y tratamientos')
 
 # ---------------- Médicos ----------------
@@ -365,6 +373,7 @@ f'''<div class="tabla"><table>
 <tbody>
 {NL.join(f'<tr><th scope="row">{t}</th><td>{x}</td></tr>' for t, x in COLEGA)}
 </tbody></table></div>
+<p class="siguiente">Antes de derivar: <a href="estudios.html#alergenos">estudios y alérgenos disponibles</a></p>
 <div class="bloques">
 <section><h2>Qué sirve que traiga</h2><ul><li>Motivo de la derivación y diagnóstico presuntivo</li><li>Medicación actual, con dosis</li><li>Estudios previos: laboratorio, espirometría, imágenes</li><li>Si hubo una reacción: qué, cuándo, en cuánto tiempo y cómo se trató</li></ul></section>
 <section><h2>Contacto</h2><p>Teléfono <a href="tel:+541147151383">11 4715 1383</a> o <a href="mailto:{EMAIL}">{EMAIL}</a>. El paciente pide el turno <a href="turnos.html">por WhatsApp</a>.</p><p>No mande datos del paciente por chat: que venga con la derivación.</p></section>

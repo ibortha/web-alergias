@@ -233,7 +233,7 @@ figcaption a{color:inherit}
 .alergia .consultar{color:var(--marca)}
 .alergia:hover .consultar{text-decoration:underline}
 .alergia .ahora{position:absolute;top:12px;left:12px}
-.grilla{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px 20px}
+.grilla{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px 20px}
 .grilla a{display:block;color:var(--texto);text-decoration:none}
 .grilla img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin-bottom:10px}
 .grilla b{display:block;font:400 23px/1.2 var(--serif)}
@@ -361,6 +361,10 @@ figcaption a{color:inherit}
 }
 @media (max-width:340px){.medicos li{grid-template-columns:84px 1fr;gap:12px}.medicos h2{font-size:21px}.wa{padding:9px 11px}}
 @media (prefers-reduced-motion:reduce){.flotante{transition:none}@view-transition{navigation:none}}
+
+/* Alérgenos que se estudian */
+.alergenos{margin-top:14px}
+@media (min-width:901px){.tabla.alergenos th:first-child{width:28%}}
 
 /* Llamado a sacar turno, en la bajada de cada página, menos la portada */
 .cta,.titulo p.cta{margin-top:10px;font-weight:600;color:var(--texto)}

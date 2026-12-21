@@ -13,7 +13,7 @@ Los textos se cambian en `herramientas/contenido.py`. Después se corre `python 
 | SEO | título y descripción por página, canonical, Open Graph, datos estructurados (consultorio, médicos, migas, preguntas, notas médicas) |
 | Velocidad | fotos WebP en dos tamaños con carga diferida, tipografías propias, compresión y caché |
 | Errores | páginas 404 y 500; las direcciones viejas (`Home.html`, `Practicas.html`) redirigen |
-| Páginas | Inicio, Alergias (por causa, síntoma y mes), 10 notas, Estudios, Médicos, Turnos, Preguntas, Cómo llegar |
+| Páginas | Inicio, Alergias (por causa, síntoma y mes), 11 notas, Estudios (con la lista de alérgenos), Médicos, Turnos, Preguntas, Cómo llegar |
 | Guías | Antes de venir (con hoja para imprimir), Alergia y escuela, Para colegas |
 | Contacto | formulario de 3 campos que abre WhatsApp, botón flotante en celular, mapa propio |
 | Legales | Privacidad (Ley 25.326), Términos, Créditos de fotos |
@@ -25,7 +25,7 @@ Los textos se cambian en `herramientas/contenido.py`. Después se corre `python 
 1. **Activar HTTPS. Va primero:** hoy el servidor muestra un certificado que es del hosting (cpanel.cvar1.towebs.com), no de este dominio, y además venció el 22/8/2026. Pedirle a Towebs un certificado para alergiaborthaburu.com.ar, con y sin www. El sitio nuevo usa direcciones https.
 2. Que los médicos completen `Para-los-medicos.html`: aprueban los textos y responden los puntos 3 y 4.
 3. Pasar las matrículas (M.N.) de los tres médicos.
-4. Confirmar si atienden alergia a alimentos, mascotas y picaduras, desde qué edad, si hacen prueba del parche o videoconsulta, y los datos de inmunoterapia. La nota de picaduras no está en la portada hasta que lo confirmen: se activa sacando `inicio=False` en `contenido.py`.
+4. Confirmar la lista de enfermedades que atienden (es la típica de la especialidad, no sale de un papel del consultorio), desde qué edad, y si hacen prueba del parche o videoconsulta. Los alérgenos y los estudios ya están cargados con los datos del 21/12/2026, sacados de las planillas de testificación.
 5. Que un abogado revise Privacidad y Términos, y si la publicidad necesita autorización previa (Ley 17.132, art. 10).
 6. Subir `Web-para-subir.zip` siguiendo el `LEEME.txt` que trae adentro. Revisar que hayan subido `.htaccess` y `.well-known` (pueden aparecer ocultos).
 7. Con el https andando, activar en `.htaccess` las líneas marcadas. HSTS, una semana después.
