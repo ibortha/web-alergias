@@ -55,6 +55,10 @@ def credito(n):
     c = CREDITOS[n]
     return f'Foto: {H.escape(c["autor"])}, <a href="{H.escape(c["pag"])}">{c["lic"].replace("Public domain", "dominio público")}</a>'
 
+ICONO_TEL = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>'
+ICONO_PIN = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>'
+ICONO_LISTA = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>'
+
 def cta(arch, link=True):
     q, a = CTA[arch]
     return f'<p class="cta">{q + " " if q else ""}' + (f'<a href="{WA}">{a}</a>' if link else a) + '</p>'
@@ -69,7 +73,16 @@ def pagina(archivo, titulo, descripcion, cuerpo, corto, extra='', migas=(), secc
             {"@type": "ListItem", "position": i + 1, "name": t, "item": u} for i, (t, u) in enumerate(pasos)]})
     elif SEARCH_CONSOLE or BING:
         extra += (f'<meta name="google-site-verification" content="{SEARCH_CONSOLE}">\n' if SEARCH_CONSOLE else '') + (f'<meta name="msvalidate.01" content="{BING}">\n' if BING else '')
-    flot = '' if archivo == 'turnos.html' else f'<a class="flotante" href="{WA}" aria-label="Pedir turno por WhatsApp">{ICONO_WA}</a>\n'
+    flot = f'''<details class="menu-turnos">
+<summary>{ICONO_CAL}<span>Turnos</span></summary>
+<nav aria-label="Turnos">
+<a class="mt-wa" href="{WA}">{ICONO_WA}Pedir turno por WhatsApp</a>
+<a href="tel:+541147151383">{ICONO_TEL}Llamar al 11 4715 1383</a>
+<a href="como-llegar.html">{ICONO_PIN}Cómo llegar</a>
+<a href="antes-de-venir.html">{ICONO_LISTA}Antes de venir</a>
+</nav>
+</details>
+'''
     ga = f' data-ga="{GA4}"' if GA4 else ''
     boton_cookies = ' · <button type="button" data-cookies>Cookies</button>' if GA4 else ''
     w(archivo, f'''<!DOCTYPE html>
@@ -150,9 +163,13 @@ for a in A: a['arch'] = f'alergia-{a["id"]}.html'
 NOM = {a['id']: a for a in A}
 
 # ---------------- Inicio ----------------
+MESES_TXT = {'pastos': 'De fines de septiembre a principios de enero', 'platano': 'De fines de agosto a octubre', 'acaros': 'Todo el año', 'hongos': 'Todo el año', 'mascotas': 'Todo el año'}
+ICONO_CAL = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>'
+def cuando(a): return MESES_TXT.get(a['id']) or a['cuando']
+
 def tarjeta(a):
     datos = f' data-meses="{a["meses"]}"' if a['meses'] else ''
-    barra = '<div class="meses" aria-hidden="true"></div>\n' if a['meses'] else ''
+    barra = f'<p class="temporada-txt">{ICONO_CAL}{cuando(a)}</p>\n'
     return f'''<article class="alergia"{datos}>
 {foto(a["id"], a["alt"], "272px")}
 <div><h3><a href="{a["arch"]}">{a["n"]}</a></h3><p class="cuando">{a["sub"]}</p></div>
@@ -167,12 +184,12 @@ f'''<div class="ancho inicio">
 <span class="estado" data-estado>Lun, mar y jue de 9 a 18 · mié y vie de 9 a 12</span>
 <h1>Alergia e inmunología en Recoleta.</h1>
 <p class="bajada">Junín 1390, planta baja.</p>
+<p class="nota cob">Atendemos OSDE y Omint. Si tiene otra cobertura, pregúntenos.</p>
 <div class="botones">
-<a class="btn lleno" href="{WA}">{ICONO_WA}Pedir turno por WhatsApp</a>
+<a class="btn lleno verde" href="{WA}">{ICONO_WA}Pedir turno por WhatsApp</a>
 <a class="btn" href="estudios.html">Qué estudios hacemos</a>
 </div>
-<p class="nota">Atendemos OSDE y Omint. Si tiene otra cobertura, pregúntenos.</p>
-<p class="nota urg">Si le falta el aire o se le hincha la cara, no espere turno: vaya a una guardia o llame al 107.</p>
+<p class="nota urg"><b>Urgencias.</b> Si le falta el aire o se le hincha la cara, no espere turno: vaya a una guardia o llame al 107.</p>
 </div>
 <section aria-labelledby="t-alergias">
 <div class="alergias-cab">
@@ -190,7 +207,6 @@ f'''<div class="ancho inicio">
 </div>''', 'Inicio', ld({"@context": "https://schema.org", "@graph": [CLINICA, {"@type": "WebSite", "name": NOMBRE, "url": BASE, "inLanguage": "es-AR"}]}))
 
 # ---------------- Alergias ----------------
-MESES_TXT = {'pastos': 'De fines de septiembre a principios de enero', 'platano': 'De fines de agosto a octubre', 'acaros': 'Todo el año', 'hongos': 'Todo el año', 'mascotas': 'Todo el año'}
 def enlaces(ids): return ', '.join(f'<a href="{NOM[i]["arch"]}">{NOM[i]["n"]}</a>' for i in ids)
 filas = NL.join(f'<tr><th scope="row">{s}</th><td>{d}</td><td>{enlaces(ids)}</td></tr>' for s, d, ids in SINTOMAS)
 grilla = NL.join(f'<li><a href="{a["arch"]}">{foto(a["id"], "", "(max-width:900px) 45vw, 280px")}<b>{a["n"]}</b><small>{a["cuando"]}</small></a></li>' for a in A)
@@ -224,8 +240,7 @@ f'''<div class="ancho pagina">
 for i, a in enumerate(A):
     sig = A[(i + 1) % len(A)]
     fuentes = ' · '.join(f'<a href="{u}">{t}</a>' for t, u in a['f'])
-    pie_meses = 'Presente todo el año.' if a['meses'] == 'todo' else 'Meses con más polen en Buenos Aires, aproximados.'
-    barra = f'<div class="meses-fila" data-meses="{a["meses"]}"><div class="meses" aria-hidden="true"></div><p class="fuentes">{pie_meses}</p></div>' if a['meses'] else ''
+    barra = (f'<p class="temporada-txt">{ICONO_CAL}<span><b>Cuándo:</b> ' + ('todo el año.' if a['meses'] == 'todo' else f'{cuando(a).lower()}, aproximadamente, en Buenos Aires.') + '</span></p>') if a['meses'] else ''
     urg = f'<div class="aviso"><b>Cuándo es urgencia.</b> {a["urg"] if isinstance(a["urg"], str) else ANAFILAXIA}</div>' if a.get('urg') else ''
     bloques = NL.join(f'<section><h2>{t}</h2>{c}</section>' for t, c in a['s'])
     pagina(a['arch'], f'{a.get("titulo") or "Alergia: " + a["n"].lower()} · {NOMBRE}', a['desc'],
@@ -237,7 +252,7 @@ f'''<article class="ancho pagina">
 <p class="bajada">{a["t"]}</p>
 {barra}
 {cta(a["arch"], False)}
-<div class="botones"><a class="btn lleno" href="{WA}">{ICONO_WA}Pedir turno</a></div>
+<div class="botones"><a class="btn lleno verde" href="{WA}">{ICONO_WA}Pedir turno</a></div>
 </div>
 <figure>{foto(a["id"], a["alt"], "(max-width:900px) 100vw, 620px", False)}<figcaption>{credito(a["id"])}</figcaption></figure>
 </div>
@@ -302,7 +317,7 @@ f'''<div class="ancho pagina">
 <div><label for="f-nombre">Nombre y apellido</label><input id="f-nombre" name="nombre" autocomplete="name" required maxlength="80" aria-describedby="e-nombre"><p class="error" id="e-nombre" hidden>Escriba su nombre.</p></div>
 <div><label for="f-cober">Cobertura</label><select id="f-cober" name="cobertura"><option>OSDE</option><option>Omint</option><option>Otra</option><option>Particular</option></select></div>
 <div><label for="f-tipo">Tipo de turno</label><select id="f-tipo" name="tipo"><option>Primera consulta</option><option>Control</option><option>Estudio con orden médica</option></select></div>
-<button class="btn lleno" type="submit">{ICONO_WA}Escribir por WhatsApp</button>
+<button class="btn lleno verde" type="submit">{ICONO_WA}Escribir por WhatsApp</button>
 <p class="chico" role="status" data-estado-form></p>
 <p class="chico">Este sitio no guarda lo que escribe. No hace falta que mande datos de salud por chat: se hablan en la consulta. <a href="privacidad.html">Privacidad</a>.</p>
 <noscript><p>Escríbanos directo: <a href="{WA}">11 3602 1480</a>.</p></noscript>

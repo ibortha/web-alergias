@@ -26,7 +26,7 @@ head = base.split('<link rel="stylesheet" href="estilos.css">')[0]
 head = head.replace('<title>Consultorio de Alergias Borthaburu · Alergia e Inmunología en Recoleta</title>', '<title>Consultorio de Alergias Borthaburu</title>')
 jsonld = re.search(r'<script type="application/ld\+json">.*?</script>', base, re.S).group(0)
 header = re.search(r'<a class="saltar".*?</header>', base, re.S).group(0).replace(' aria-current="page"', '')
-footer = re.search(r'<footer class="pie">.*?</footer>\n<a class="flotante".*?</a>', base, re.S).group(0)
+footer = re.search(r'<footer class="pie">.*?</footer>\n<details class="menu-turnos">.*?</details>', base, re.S).group(0)
 head = re.sub(r'<link rel="(?:manifest|preload|apple-touch-icon)"[^>]*>\n|<link rel="icon" href="favicon.ico"[^>]*>\n', '', head)
 
 secciones = []
@@ -40,7 +40,6 @@ css = (W / 'estilos.css').read_text(encoding='utf-8') + '''
 /* Una sola página: se muestra una vista por vez */
 .vista{display:none}
 .vista.activa{display:block}
-body:has(#turnos.activa) .flotante{display:none!important}
 '''
 css = re.sub(r'url\((fuentes/[^)]+)\)', lambda m: 'url(data:font/woff2;base64,' + base64.b64encode((W / m.group(1)).read_bytes()).decode() + ')', css)
 js = (W / 'sitio.js').read_text(encoding='utf-8')
@@ -51,6 +50,7 @@ nav_js = '''
     var ancla = document.getElementById((location.hash || '#index').slice(1));
     var vista = (ancla && ancla.closest('.vista')) || document.getElementById('index'), id = vista.id;
     vistas.forEach(function (v) { v.classList.toggle('activa', v.id === id); });
+    var menu = document.querySelector('.menu-turnos'); if (menu) menu.open = false;
     document.querySelectorAll('.nav a').forEach(function (a) {
       if (a.getAttribute('href') === '#' + id || (a.getAttribute('href') === '#' + (id.indexOf('alergia-') === 0 ? 'alergias' : { escuela: 'alergias', 'antes-de-venir': 'turnos', colegas: 'medicos' }[id]))) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });

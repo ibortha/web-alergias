@@ -21,62 +21,84 @@ Junín 1390, planta baja.
 
 Atendemos OSDE y Omint. Si tiene otra cobertura, pregúntenos.
 
-Si le falta el aire o se le hincha la cara, no espere turno: vaya a una guardia o llame al 107.
+Urgencias. Si le falta el aire o se le hincha la cara, no espere turno: vaya a una guardia o llame al 107.
 
 ## Qué alergias vemos
 
 ### Pastos
 Gramíneas de plazas y parques
 
+De fines de septiembre a principios de enero
+
 El pasto larga polen de fines de septiembre a principios de enero. Pican la nariz y los ojos, y los días de viento es peor.
 
 ### Plátano
 El árbol de las veredas porteñas
+
+De fines de agosto a octubre
 
 Poliniza al empezar la primavera. Muchos lo confunden con un resfrío que no se va.
 
 ### Ácaros
 Polvo de la casa
 
+Todo el año
+
 Viven en colchones, almohadas y alfombras. No se ven, y los síntomas suelen ser peores al despertar.
 
 ### Hongos
 Humedad y moho
+
+Todo el año
 
 El moho larga esporas que no se ven y flotan en el aire. Crece donde hay humedad: el baño, el lavadero, una pared con filtración.
 
 ### Gatos y perros
 Mascotas y otros animales
 
+Todo el año
+
 El problema no es el pelo: son proteínas de la piel y la saliva. Por eso raparlo no lo resuelve.
 
 ### Medicamentos
 Y medios de contraste
+
+En cualquier momento
 
 Antibióticos, antiinflamatorios, anestésicos, contrastes. No toda reacción es alergia, y vale la pena saberlo.
 
 ### Alimentos
 Chicos y grandes
 
+En cualquier momento
+
 Ronchas, hinchazón o malestar después de comer. Primero hay que saber si es alergia o intolerancia.
 
 ### Laboral
 Lo que aparece en el trabajo
+
+En cualquier momento
 
 Empeora en el trabajo y mejora el fin de semana o en vacaciones. Harina, látex, productos químicos.
 
 ### Piel
 Ronchas, eccema, picazón
 
+En cualquier momento
+
 Urticaria, dermatitis atópica y dermatitis de contacto pican las tres, pero no son lo mismo ni se estudian igual.
 
 ### Asma
 Tos, silbido, falta de aire
 
+Todo el año
+
 Los bronquios se inflaman y se cierran. En muchas personas lo dispara una alergia, y saber cuál ayuda a prevenir.
 
 ### Picaduras
 Abejas, avispas, mosquitos
+
+Sobre todo en verano
 
 Que se hinche donde picó es lo esperable. Otra cosa es que aparezca algo lejos de la picadura.
 
@@ -185,7 +207,7 @@ Alergias / Pastos
 
 El pasto larga polen de fines de septiembre a principios de enero. Pican la nariz y los ojos, y los días de viento es peor.
 
-Meses con más polen en Buenos Aires, aproximados.
+Cuándo: de fines de septiembre a principios de enero, aproximadamente, en Buenos Aires.
 
 ¿Será el pasto? Saque un turno y confírmelo.
 
@@ -224,7 +246,7 @@ Alergias / Plátano
 
 Poliniza al empezar la primavera. Muchos lo confunden con un resfrío que no se va.
 
-Meses con más polen en Buenos Aires, aproximados.
+Cuándo: de fines de agosto a octubre, aproximadamente, en Buenos Aires.
 
 ¿Alergia o resfrío? Saque un turno y despeje la duda.
 
@@ -263,7 +285,7 @@ Alergias / Ácaros
 
 Viven en colchones, almohadas y alfombras. No se ven, y los síntomas suelen ser peores al despertar.
 
-Presente todo el año.
+Cuándo: todo el año.
 
 ¿Serán los ácaros? Saque un turno y confírmelo.
 
@@ -303,7 +325,7 @@ Alergias / Hongos
 
 El moho larga esporas que no se ven y flotan en el aire. Crece donde hay humedad: el baño, el lavadero, una pared con filtración.
 
-Presente todo el año.
+Cuándo: todo el año.
 
 ¿Será la humedad? Saque un turno y confírmelo.
 
@@ -345,7 +367,7 @@ Alergias / Gatos y perros
 
 El problema no es el pelo: son proteínas de la piel y la saliva. Por eso raparlo no lo resuelve.
 
-Presente todo el año.
+Cuándo: todo el año.
 
 ¿Será su mascota? Saque un turno y confírmelo.
 

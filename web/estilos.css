@@ -13,6 +13,8 @@
   --marca-fuerte:#12358a;
   --marca-suave:#d5e0f7;
   --alerta:#b42318;
+  --verde:#14713c;
+  --verde-fuerte:#0d5229;
   --subte-h:#ffd100;
 
   --serif:Gelasio,Georgia,"Times New Roman",serif;
@@ -42,8 +44,8 @@ p{margin:0}
 .nav a{color:var(--texto);text-decoration:none;font-size:16px;font-weight:600;padding:6px 0;border-bottom:2px solid transparent}
 .nav a:hover{border-color:var(--linea);color:var(--texto)}
 .nav a[aria-current="page"]{border-color:var(--texto)}
-.wa{display:inline-flex;align-items:center;gap:8px;background:var(--marca);color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:10px 16px;border-radius:999px;white-space:nowrap}
-.wa:hover{background:var(--marca-fuerte);color:#fff}
+.wa{display:inline-flex;align-items:center;gap:8px;background:var(--verde);color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:10px 16px;border-radius:999px;white-space:nowrap}
+.wa:hover{background:var(--verde-fuerte);color:#fff}
 .wa svg{width:18px;height:18px}
 
 /* Pie */
@@ -372,3 +374,40 @@ figcaption a{color:inherit}
 .titulo .cta:first-child{margin:0 0 6px}
 .nota-cab .cta{font-size:19px;margin-top:20px}
 .cta + .botones{margin-top:16px}
+
+/* Turnos por WhatsApp en verde */
+.btn.lleno.verde{background:var(--verde);border-color:var(--verde)}
+.btn.lleno.verde:hover{background:var(--verde-fuerte);border-color:var(--verde-fuerte)}
+
+/* Coberturas antes del botón y urgencia en recuadro, en la portada */
+.inicio .nota.cob{margin-top:14px;color:var(--texto)}
+.inicio .nota.cob + .botones{margin-top:16px}
+.inicio .nota.urg{margin-top:22px;border:1.5px solid var(--alerta);border-left-width:5px;background:#fbeceb;color:var(--texto);padding:12px 16px;max-width:44ch}
+.inicio .nota.urg b{color:var(--alerta)}
+
+/* Cuándo aparece, en palabras */
+.temporada-txt{display:flex;gap:8px;align-items:flex-start;font-size:15px;font-weight:600;margin-top:4px}
+.temporada-txt svg{width:18px;height:18px;flex:none;margin-top:2px}
+.nota-cab .temporada-txt{font-size:17px;font-weight:400;margin-top:18px;max-width:40ch}
+.nota-cab .temporada-txt svg{margin-top:3px}
+
+/* Menú flotante de turnos */
+.menu-turnos{position:fixed;right:20px;bottom:20px;z-index:30;display:flex;flex-direction:column-reverse;align-items:flex-end;gap:10px;transition:opacity .2s,transform .2s}
+.menu-turnos summary{list-style:none;display:inline-flex;align-items:center;gap:8px;cursor:pointer;background:var(--verde);color:#fff;font:600 17px/1 var(--sans);padding:15px 20px;border-radius:999px;box-shadow:0 4px 14px rgba(22,25,31,.28)}
+.menu-turnos summary::-webkit-details-marker{display:none}
+.menu-turnos summary:hover{background:var(--verde-fuerte)}
+.menu-turnos summary svg{width:20px;height:20px}
+.menu-turnos[open] summary span::after{content:" ✕";font-size:14px}
+.menu-turnos nav{display:grid;gap:2px;background:var(--superficie);border:1px solid var(--linea);border-radius:14px;padding:8px;box-shadow:0 8px 28px rgba(22,25,31,.22);min-width:260px}
+.menu-turnos nav a{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;color:var(--texto);text-decoration:none;font-weight:600;font-size:16px;min-height:48px}
+.menu-turnos nav a:hover{background:var(--fondo)}
+.menu-turnos nav svg{width:20px;height:20px;flex:none;color:var(--marca)}
+.menu-turnos nav .mt-wa{background:var(--verde);color:#fff}
+.menu-turnos nav .mt-wa:hover{background:var(--verde-fuerte)}
+.menu-turnos nav .mt-wa svg{color:#fff}
+.menu-turnos.oculto{opacity:0;transform:translateY(12px);pointer-events:none;visibility:hidden}
+.pie{padding-bottom:84px}
+@media (max-width:600px){.menu-turnos{right:14px;bottom:14px}.menu-turnos summary{padding:14px 18px}}
+@media print{.menu-turnos{display:none}}
+@media (prefers-reduced-motion:reduce){.menu-turnos{transition:none}}
+.menu-turnos:not([open]) nav{display:none}

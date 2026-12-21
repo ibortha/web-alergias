@@ -43,6 +43,7 @@
   }
   lista('[data-meses]').forEach(function (c) {
     var barra = c.querySelector('.meses'), n = nivelesDe(c);
+    if (!barra) return;
     for (var mes = 1; mes <= 12; mes++) {
       var s = document.createElement('span');
       s.textContent = INICIALES[mes - 1];
@@ -74,16 +75,15 @@
     });
   }
 
-  // Botón flotante: aparece cuando el de arriba ya no se ve
-  var flotante = document.querySelector('.flotante'), arriba = document.querySelector('.enc .wa');
-  if (flotante && arriba && 'IntersectionObserver' in window) {
-    var vistos = new Set(), mirar = [arriba].concat(lista('main .btn.lleno, .pie'));
-    var ob = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) vistos.add(e.target); else vistos.delete(e.target); });
-      flotante.classList.toggle('oculto', vistos.size > 0);
-    });
-    flotante.classList.add('oculto');
-    mirar.forEach(function (e) { ob.observe(e); });
+  // Menú flotante de turnos: se cierra con Escape o tocando afuera, y se corre cuando aparece el pie
+  var menu = document.querySelector('.menu-turnos');
+  if (menu) {
+    document.addEventListener('click', function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
+    var pie = document.querySelector('.pie');
+    if (pie && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) { menu.classList.toggle('oculto', es[0].isIntersecting && !menu.open); }).observe(pie);
+    }
   }
 
   // Carrusel: lo que está en temporada va primero
