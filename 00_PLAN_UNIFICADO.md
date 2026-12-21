@@ -158,3 +158,20 @@ Polen de la semana: solo si hay dato publicado y citable (la página de la AAAeI
 - [ ] Elegir fecha de inicio (sección 8)
 - [ ] Desde el celular: dos enlaces en el perfil (turnos por WhatsApp y sitio web) y, el día del lanzamiento, historias y destacadas
 - [ ] Contestar "arranquemos" para seguir con la instalación que describe el kit (`CLAUDE.md`, sección 2)
+
+## 13. Sumado el 21/12/2026 (tres informes de referencia)
+
+El detalle está en `Plan-Redes-y-Consultorio.html`. Se edita en `herramientas/plan_textos.py` y se arma con `python -X utf8 -B herramientas/plan.py`.
+
+- **Arranque propuesto:** martes 5/1/2027, la opción recomendada en el punto 8. Las dos primeras semanas son las del kit. Del 19/1 al 2/3 hay 19 piezas nuevas con guion, texto y fuente.
+- **Marca:** las piezas nuevas van en negro sobre gris (Gelasio y Source Sans 3). Reemplaza la paleta y las letras del punto 4 desde el 19/1. Los reels ya hechos se usan como están.
+- **Regla nueva:** las piezas que hablan de tratamientos van sin teléfono (Código de ética de la AMA, art. 326).
+- **Palabras nuevas de WhatsApp:** PICADURA, RONCHA, FRUTA, TURNO, ACARO, TOS, COLE, CONTACTO, LABORAL. SOPLAR ya tiene guion.
+- **Espirometría:** el guion nuevo no dice cuánto dura, porque ese dato sigue sin confirmar.
+- **Consultorio:** mensajes de WhatsApp, tipos de turno, informe para el médico que deriva y papeles para revisar.
+
+## 14. Trato y nombres (pedido del 21/12/2026)
+
+- **De usted**, en la web y en todo lo institucional. Los textos de redes y los mensajes de WhatsApp de `Plan-Redes-y-Consultorio.html` todavía están de vos: hay que pasarlos antes de usarlos.
+- **Médicos:** nombre completo y «Dr.» adelante: Dr. Pedro H. Borthaburu, Dr. Eduardo Bacigaluppi, Dr. Héctor Suli.
+- `probar.py` avisa si en la web aparece un «vos» o un médico sin «Dr.».

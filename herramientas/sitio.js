@@ -51,6 +51,41 @@
     }
   });
 
+  lista('[data-imprimir]').forEach(function (b) { b.addEventListener('click', function () { window.print(); }); });
+
+  // Buscador de preguntas: sin tildes ni mayúsculas
+  var buscar = document.querySelector('[data-buscar]');
+  if (buscar) {
+    var llano = function (s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+    var grupos = lista('.faq'), aviso = document.querySelector('[data-sin]');
+    buscar.addEventListener('input', function () {
+      var palabras = llano(buscar.value).split(/\s+/).filter(Boolean), total = 0;
+      grupos.forEach(function (g) {
+        var hay = 0;
+        lista('details', g).forEach(function (d) {
+          var texto = llano(d.textContent), si = palabras.every(function (p) { return texto.indexOf(p) >= 0; });
+          d.hidden = !si; if (si) hay++;
+          if (!palabras.length) d.open = false;
+        });
+        g.hidden = !hay; total += hay;
+      });
+      aviso.hidden = !palabras.length;
+      aviso.textContent = !palabras.length ? '' : total ? (total === 1 ? '1 pregunta' : total + ' preguntas') : 'No está esa palabra. Pruebe con otra o escríbanos por WhatsApp.';
+    });
+  }
+
+  // Botón flotante: aparece cuando el de arriba ya no se ve
+  var flotante = document.querySelector('.flotante'), arriba = document.querySelector('.enc .wa');
+  if (flotante && arriba && 'IntersectionObserver' in window) {
+    var vistos = new Set(), mirar = [arriba].concat(lista('main .btn.lleno, .pie'));
+    var ob = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) vistos.add(e.target); else vistos.delete(e.target); });
+      flotante.classList.toggle('oculto', vistos.size > 0);
+    });
+    flotante.classList.add('oculto');
+    mirar.forEach(function (e) { ob.observe(e); });
+  }
+
   // Carrusel: lo que está en temporada va primero
   var carrusel = document.querySelector('.carrusel');
   if (carrusel) {
@@ -94,8 +129,8 @@
         '\nCobertura: ' + form.elements.cobertura.value + '\nTurno: ' + form.elements.tipo.value;
       var url = 'https://wa.me/5491136021480?text=' + encodeURIComponent(texto);
       var estado = form.querySelector('[data-estado-form]'), a = document.createElement('a');
-      estado.textContent = 'Listo. Falta que toques enviar en WhatsApp. ';
-      a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Si no se abrió, tocá acá.';
+      estado.textContent = 'Listo. Falta que toque enviar en WhatsApp. ';
+      a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Si no se abrió, toque acá.';
       estado.appendChild(a);
       medir('turno_formulario');
       window.open(url, '_blank', 'noopener');
@@ -119,7 +154,7 @@
     if (document.querySelector('.galletas')) return;
     var d = document.createElement('div');
     d.className = 'galletas'; d.setAttribute('role', 'region'); d.setAttribute('aria-label', 'Cookies');
-    d.innerHTML = '<p>¿Nos dejás contar tu visita con Google Analytics? Usa cookies. <a href="privacidad.html">Privacidad</a></p>' +
+    d.innerHTML = '<p>¿Nos deja contar su visita con Google Analytics? Usa cookies. <a href="privacidad.html">Privacidad</a></p>' +
       '<div class="botones"><button type="button" class="btn" data-v="no">No</button><button type="button" class="btn" data-v="si">Sí</button></div>';
     d.addEventListener('click', function (e) {
       var v = e.target.getAttribute('data-v'), antes = leer();

@@ -27,6 +27,18 @@ for p in sorted(W.glob('*.html')):
     for j in re.findall(r'(?s)<script type="application/ld\+json">(.*?)</script>', s): json.loads(j)
     for i in re.findall('<img[^>]+>', s):
         if 'alt=' not in i or 'width=' not in i: mal.append(f'{p.name}: imagen sin alt o medidas {i[:60]}')
+# Trato de usted y nombres completos con Dr. (pedido del 21/12/2026)
+VOSEO = re.compile(r"\b(vos|sos|te|ti|tu|tus|\w+[áé]s|vivís|sentís|escribís|venís|decís|conseguís|pedí|escribí|vení|seguí|elegí|"
+                   r"(?:llam|and|mir|prob|cont|avis|pregunt|consult|complet|anot|toc|busc|mand|dej|habl|junt|tra|le|hac)[áé])\b", re.I)
+SI = {'además', 'después', 'más', 'demás', 'jamás', 'interés', 'estrés', 'inglés', 'través', 'esté', 'raigrás', 'bebés', 'francés'}
+for p in sorted(W.glob('*.html')) + [W / 'sitio.js', W / 'llms-full.txt']:
+    s = p.read_text(encoding='utf-8')
+    if p.suffix == '.html': s = re.sub(r'<svg.*?</svg>|(?:href|src|srcset|class|id|lang)="[^"]*"', ' ', s, flags=re.S)
+    if p.suffix == '.js': s = ' '.join(re.findall(r"'([^']*)'", s))
+    for m in VOSEO.finditer(s):
+        if m[0].lower() not in SI: mal.append(f'{p.name}: tuteo «{s[max(0, m.start()-20):m.end()+15]}»'.replace('\n', ' '))
+    for m in re.finditer(r'(?:Pedro H\. Borthaburu|Bacigaluppi|Suli)\b', s):
+        if not re.search(r'Dr\. (?:Eduardo |Héctor )?$', s[:m.start()]): mal.append(f'{p.name}: nombre sin Dr. o incompleto: {m[0]}')
 mal += [f'repetido: {k}' for c in (tit, desc) for k, n in c.items() if n > 1]
 loc = [e.text.split('/')[-1] or 'index.html' for e in ET.parse(W / 'sitemap.xml').iter() if e.tag.endswith('loc')]
 if set(loc) != {p.name for p in pags}: mal.append('sitemap distinto de las páginas')

@@ -1,7 +1,7 @@
 # Checklist de la web · 21 de diciembre de 2026
 
 El sitio está en `web/`. Todavía no se subió al hosting.
-Los textos se cambian en `herramientas/contenido.py`. Después se corre `python -X utf8 herramientas/armar.py` y `python -X utf8 herramientas/unir.py`.
+Los textos se cambian en `herramientas/contenido.py`. Después se corre `python -X utf8 herramientas/armar.py` `python -X utf8 herramientas/unir.py` y `python -X utf8 herramientas/entregar.py`, que rehace el ZIP y la hoja para los médicos.
 
 ## Hecho
 
@@ -13,7 +13,8 @@ Los textos se cambian en `herramientas/contenido.py`. Después se corre `python 
 | SEO | título y descripción por página, canonical, Open Graph, datos estructurados (consultorio, médicos, migas, preguntas, notas médicas) |
 | Velocidad | fotos WebP en dos tamaños con carga diferida, tipografías propias, compresión y caché |
 | Errores | páginas 404 y 500; las direcciones viejas (`Home.html`, `Practicas.html`) redirigen |
-| Páginas | Inicio, Alergias, 7 notas, Estudios, Médicos, Turnos, Preguntas, Cómo llegar |
+| Páginas | Inicio, Alergias (por causa, síntoma y mes), 10 notas, Estudios, Médicos, Turnos, Preguntas, Cómo llegar |
+| Guías | Antes de venir (con hoja para imprimir), Alergia y escuela, Para colegas |
 | Contacto | formulario de 3 campos que abre WhatsApp, botón flotante en celular, mapa propio |
 | Legales | Privacidad (Ley 25.326), Términos, Créditos de fotos |
 | Accesibilidad | textos alternativos, etiquetas en el formulario, salto al contenido, uso con teclado |
@@ -21,18 +22,18 @@ Los textos se cambian en `herramientas/contenido.py`. Después se corre `python 
 
 ## Falta, y lo tienen que hacer ustedes
 
-1. **Renovar el certificado HTTPS. Va primero:** hoy está vencido y el sitio nuevo usa direcciones https.
-2. Que los médicos lean y aprueben todos los textos médicos.
+1. **Activar HTTPS. Va primero:** hoy el servidor muestra un certificado que es del hosting (cpanel.cvar1.towebs.com), no de este dominio, y además venció el 22/8/2026. Pedirle a Towebs un certificado para alergiaborthaburu.com.ar, con y sin www. El sitio nuevo usa direcciones https.
+2. Que los médicos completen `Para-los-medicos.html`: aprueban los textos y responden los puntos 3 y 4.
 3. Pasar las matrículas (M.N.) de los tres médicos.
-4. Confirmar si atienden alergia a alimentos y a mascotas, y los datos de inmunoterapia.
+4. Confirmar si atienden alergia a alimentos, mascotas y picaduras, desde qué edad, si hacen prueba del parche o videoconsulta, y los datos de inmunoterapia. La nota de picaduras no está en la portada hasta que lo confirmen: se activa sacando `inicio=False` en `contenido.py`.
 5. Que un abogado revise Privacidad y Términos, y si la publicidad necesita autorización previa (Ley 17.132, art. 10).
-6. Subir el contenido de `web/`, incluidos `.htaccess` y `.well-known` (pueden aparecer ocultos).
+6. Subir `Web-para-subir.zip` siguiendo el `LEEME.txt` que trae adentro. Revisar que hayan subido `.htaccess` y `.well-known` (pueden aparecer ocultos).
 7. Con el https andando, activar en `.htaccess` las líneas marcadas. HSTS, una semana después.
 8. Crear Google Search Console y Bing Webmaster, y enviar `sitemap.xml`.
 9. Crear Google Analytics 4 y poner el código en `GA4`, en `herramientas/armar.py`.
 10. Completar la ficha de Google Maps con los mismos datos.
 11. Pedir al hosting copias de seguridad automáticas. Opcional: Cloudflare y un aviso de caída.
-12. Medir con PageSpeed cuando esté online.
+12. Medir con PageSpeed cuando esté online. En la prueba local, simulando un celular con conexión lenta, el contenido principal de tres páginas apareció en menos de 2 segundos.
 13. Renovar `security.txt` antes del 20/12/2027.
 
 ## No va en este sitio

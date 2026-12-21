@@ -52,7 +52,7 @@ nav_js = '''
     var vista = (ancla && ancla.closest('.vista')) || document.getElementById('index'), id = vista.id;
     vistas.forEach(function (v) { v.classList.toggle('activa', v.id === id); });
     document.querySelectorAll('.nav a').forEach(function (a) {
-      if (a.getAttribute('href') === '#' + id || (id.indexOf('alergia-') === 0 && a.getAttribute('href') === '#alergias')) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+      if (a.getAttribute('href') === '#' + id || (a.getAttribute('href') === '#' + (id.indexOf('alergia-') === 0 ? 'alergias' : { escuela: 'alergias', 'antes-de-venir': 'turnos', colegas: 'medicos' }[id]))) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
     document.title = document.getElementById(id).getAttribute('data-titulo');
     if (ancla && ancla !== vista && vista.contains(ancla)) ancla.scrollIntoView(); else window.scrollTo(0, 0);

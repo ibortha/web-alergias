@@ -17,50 +17,73 @@ Página: https://www.alergiaborthaburu.com.ar/
 
 # Alergia e inmunología en Recoleta.
 
-Junín 1390, planta baja. Atienden los doctores Borthaburu, Bacigaluppi y Suli.
+Junín 1390, planta baja.
 
-Atendemos OSDE y Omint. Si tenés otra cobertura, preguntanos.
+Atendemos OSDE y Omint. Si tiene otra cobertura, pregúntenos.
 
-Si te falta el aire o se te hincha la cara, no esperes turno: andá a una guardia o llamá al 107.
+Si le falta el aire o se le hincha la cara, no espere turno: vaya a una guardia o llame al 107.
 
 ## Qué alergias vemos
 
 ### Pastos
-Gramíneas de plazas y parques · Por temporada
+Gramíneas de plazas y parques
 
 El pasto larga polen de fines de septiembre a principios de enero. Pican la nariz y los ojos, y los días de viento es peor.
 
 ### Plátano
-El árbol de las veredas porteñas · Por temporada
+El árbol de las veredas porteñas
 
 Poliniza al empezar la primavera. Muchos lo confunden con un resfrío que no se va.
 
 ### Ácaros
-Polvo de la casa · Todo el año
+Polvo de la casa
 
 Viven en colchones, almohadas y alfombras. No se ven, y los síntomas suelen ser peores al despertar.
 
 ### Gatos y perros
-Mascotas · Todo el año
+Mascotas
 
 El problema no es el pelo: son proteínas de la piel y la saliva. Por eso raparlo no lo resuelve.
 
 ### Medicamentos
-Y medios de contraste · En cualquier momento
+Y medios de contraste
 
 Antibióticos, antiinflamatorios, anestésicos, contrastes. No toda reacción es alergia, y vale la pena saberlo.
 
 ### Alimentos
-Chicos y grandes · En cualquier momento
+Chicos y grandes
 
 Ronchas, hinchazón o malestar después de comer. Primero hay que saber si es alergia o intolerancia.
 
 ### Laboral
-Lo que aparece en el trabajo · En cualquier momento
+Lo que aparece en el trabajo
 
 Empeora en el trabajo y mejora el fin de semana o en vacaciones. Harina, látex, productos químicos.
 
-Los meses son aproximados para Buenos Aires y cambian con el clima. Fuente: IntraMed. También podés buscar por síntoma.
+### Piel
+Ronchas, eccema, picazón
+
+Urticaria, dermatitis atópica y dermatitis de contacto pican las tres, pero no son lo mismo ni se estudian igual.
+
+### Asma
+Tos, silbido, falta de aire
+
+Los bronquios se inflaman y se cierran. En muchas personas lo dispara una alergia, y saber cuál ayuda a prevenir.
+
+Los meses son aproximados para Buenos Aires y cambian con el clima. Fuente: IntraMed.
+
+## ¿Cuándo le pasa?
+
+- En primavera
+- Al despertarme
+- Cerca de un gato
+- De noche, con tos
+- Después de comer
+- Con un remedio
+- En el trabajo
+- Me salen ronchas
+
+También puede buscar por síntoma.
 
 ---
 
@@ -84,29 +107,55 @@ Una alergia es una defensa que se equivoca: el cuerpo reacciona contra algo que 
 
 - Laboral En cualquier momento
 
+- Piel En cualquier momento
+
+- Asma Todo el año
+
+- Picaduras Sobre todo en verano
+
 ## Por síntoma
 
-Qué sentís Cómo se llama Causas para mirar 
+Qué siente Cómo se llama Causas para mirar 
 
 Estornudos, nariz tapada, agüita Rinitis alérgica Pastos, Plátano, Ácaros, Gatos y perros 
 
 Ojos rojos que pican y lagrimean Conjuntivitis alérgica Pastos, Plátano, Gatos y perros 
 
-Tos, chillido en el pecho, falta de aire Asma Ácaros, Pastos, Gatos y perros, Laboral 
+Tos, chillido en el pecho, falta de aire Asma Asma, Ácaros, Pastos, Gatos y perros, Laboral 
 
-Ronchas que van y vienen Urticaria. Si se hincha la piel, angioedema Medicamentos, Alimentos 
+Ronchas que van y vienen Urticaria. Si se hincha la piel, angioedema Piel, Medicamentos, Alimentos 
 
-Piel seca, roja y que pica, sobre todo en chicos Dermatitis atópica Ácaros, Alimentos 
+Piel seca, roja y que pica, sobre todo en chicos Dermatitis atópica Piel 
 
-Piel irritada donde algo te tocó Dermatitis de contacto Laboral 
+Piel irritada donde algo la tocó Dermatitis de contacto Piel, Laboral 
+
+Hinchazón o ronchas después de una picadura Reacción a picaduras Picaduras 
 
 Orienta, no diagnostica: el mismo síntoma puede tener otras causas.
 
+## Por mes
+
+Pastos 
+De fines de septiembre a principios de enero
+
+Plátano 
+De fines de agosto a octubre
+
+Ácaros 
+Todo el año
+
+Gatos y perros 
+Todo el año
+
+Aproximado para Buenos Aires: cambia con el clima de cada año. Fuente: IntraMed.
+
 ## Qué hace un alergista
 
-Busca la causa y arma un plan con vos. Ese plan puede combinar evitar lo que te hace mal, remedios para los síntomas, inmunoterapia en algunos casos y saber qué hacer si hay una reacción.
+Busca la causa y arma un plan con usted. Ese plan puede combinar evitar lo que le hace mal, remedios para los síntomas, inmunoterapia en algunos casos y saber qué hacer si hay una reacción.
 
-Anafilaxia: la reacción más grave. Si aparece falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo, es una urgencia: llamá al 107 o andá a la guardia más cercana. No esperes a que se pase.
+¿Empiezan las clases? Qué dejar por escrito en la escuela
+
+Anafilaxia: la reacción más grave. Si aparece falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo, es una urgencia: llame al 107 o vaya a la guardia más cercana. No espere a que se pase.
 
 ---
 
@@ -135,15 +184,15 @@ El viento y el tiempo seco levantan polen. La lluvia limpia el aire y suele dar 
 
 - Ventilar un rato corto y cerrar los días de viento
 - Viajar con las ventanillas cerradas
-- No cortar el pasto vos
-- Bañarte y cambiarte de ropa al volver de la plaza
+- Que otra persona corte el pasto
+- Bañarse y cambiarse de ropa al volver de la plaza
 
 ## Cómo se estudia
 Con la consulta y una prueba en la piel que incluye pólenes de pastos. Si hay síntomas en el pecho, el médico puede sumar una espirometría.
 
 Fuentes: IntraMed: calendario de pólenes en Buenos Aires. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
 
-Seguí con Plátano
+Siga con Plátano
 
 ---
 
@@ -165,21 +214,21 @@ El plátano empieza a polinizar a fines de agosto. Lo más fuerte es septiembre,
 - El resfrío suele irse en una o dos semanas. La alergia sigue mientras hay polen.
 - La alergia pica: nariz, ojos, paladar. El resfrío, casi nunca.
 - La fiebre no es de la alergia.
-- Si te pasa todos los años en la misma época, vale la pena estudiarlo.
+- Si le pasa todos los años en la misma época, vale la pena estudiarlo.
 
 ## Qué ayuda
 
 - Anteojos de sol en la calle
-- Lavarte la cara y las manos al llegar
+- Lavarse la cara y las manos al llegar
 - No secar la ropa afuera los días de viento
 - Consultar antes de la temporada, no en el peor momento
 
 ## Cómo se estudia
-Con la consulta y una prueba en la piel. Que te moleste la pelusa no alcanza para saber que es alergia al plátano: puede irritar a cualquiera.
+Con la consulta y una prueba en la piel. Que le moleste la pelusa no alcanza para saber que es alergia al plátano: puede irritar a cualquiera.
 
 Fuentes: IntraMed: calendario de pólenes en Buenos Aires · Buenos Aires Herald: mapa de los plátanos porteños (UBA). Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
 
-Seguí con Ácaros
+Siga con Ácaros
 
 ---
 
@@ -198,7 +247,7 @@ En el colchón, la almohada, las frazadas, las alfombras y los peluches. Les gus
 
 ## Cómo se nota
 
-- Estornudos y nariz tapada al despertarte
+- Estornudos y nariz tapada al despertarse
 - Picazón de ojos o de nariz al tender la cama o barrer
 - Tos de noche
 - En algunas personas, asma
@@ -209,14 +258,15 @@ En el colchón, la almohada, las frazadas, las alfombras y los peluches. Les gus
 - Lavar la ropa de cama una vez por semana con agua caliente, de 54 a 60 °C
 - Sacar alfombras y peluches del dormitorio
 - Trapo húmedo en vez de plumero
-- Ventilar y bajar la humedadHacé varias juntas, empezando por la cama.
+- Ventilar y bajar la humedad
+Haga varias juntas, empezando por la cama.
 
 ## Cómo se estudia
 Con la consulta y una prueba en la piel. Conviene confirmarlo antes de gastar en fundas y aparatos.
 
 Fuentes: MedlinePlus: alergias, asma y polvo. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
 
-Seguí con Gatos y perros
+Siga con Gatos y perros
 
 ---
 
@@ -237,22 +287,23 @@ No hay razas de verdad hipoalergénicas, aunque algunas pierdan menos pelo.
 ## Cómo se nota
 
 - Estornudos, ojos rojos o picazón cerca del animal
-- Ronchas donde te lamió o te rasguñó
+- Ronchas donde el animal lamió o rasguñó
 - Tos o chillido en el pecho en una casa con gatos
 
-## Si vivís con uno
+## Si vive con uno
 
 - Que no entre al dormitorio
-- Lavarte las manos después de tocarlo
+- Lavarse las manos después de tocarlo
 - Menos alfombras y telas en la casa
-- Aspirar y ventilar seguidoAntes de pensar en regalarlo, confirmá que la alergia sea a él. Puede ser a los ácaros.
+- Aspirar y ventilar seguido
+Antes de pensar en regalarlo, confirme que la alergia sea a él. Puede ser a los ácaros.
 
 ## Cómo se estudia
 Con la consulta y una prueba en la piel con extractos de gato y de perro.
 
 Fuentes: Mayo Clinic: alergia a las mascotas · Academia Americana de Pediatría: mascotas. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
 
-Seguí con Medicamentos
+Siga con Medicamentos
 
 ---
 
@@ -264,11 +315,11 @@ Alergias / Medicamentos
 
 Antibióticos, antiinflamatorios, anestésicos, contrastes. No toda reacción es alergia, y vale la pena saberlo.
 
-Cuándo es urgencia. Si aparece falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo, es una urgencia: llamá al 107 o andá a la guardia más cercana. No esperes a que se pase.
+Cuándo es urgencia. Si aparece falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo, es una urgencia: llame al 107 o vaya a la guardia más cercana. No espere a que se pase.
 
 ## ¿Fue alergia?
 No siempre. Un dolor de panza por un antibiótico suele ser un efecto adverso, no una alergia. Y hay ronchas que aparecen durante una infección y no por el remedio.
-Cargar toda la vida con un «soy alérgico» sin estudiar te puede dejar sin el mejor tratamiento.
+Cargar toda la vida con un «soy alérgico» sin estudiar puede dejar a la persona sin el mejor tratamiento. Con la penicilina es muy común: en Estados Unidos, más de 9 de cada 10 personas que dicen ser alérgicas no lo son.
 
 ## Cómo se nota
 
@@ -280,17 +331,18 @@ Cargar toda la vida con un «soy alérgico» sin estudiar te puede dejar sin el 
 ## Qué anotar
 
 - Nombre del remedio y dosis
-- Para qué lo tomabas
+- Para qué lo tomaba
 - Cuánto tardó en aparecer la reacción
-- Qué otros remedios tomabas
-- Fotos de la piel, si sacasteSi te tienen que hacer un estudio con contraste y ya tuviste una reacción, avisá antes.
+- Qué otros remedios tomaba
+- Fotos de la piel, si sacó
+Si le tienen que hacer un estudio con contraste y ya tuvo una reacción, avise antes.
 
 ## Cómo se estudia
-Lo más importante es la historia: qué pasó y en qué orden. Según el caso, el médico pide análisis (IgE total, IgE específicas, TDBH) u otras pruebas. No pruebes en tu casa a ver si te vuelve a pasar.
+Lo más importante es la historia: qué pasó y en qué orden. Según el caso, el médico pide análisis (IgE total, IgE específicas, TDBH) u otras pruebas. No pruebe en su casa a ver si le vuelve a pasar.
 
-Fuentes: MedlinePlus: alergias a medicamentos · NIH: alergias a medicamentos. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
+Fuentes: MedlinePlus: alergias a medicamentos · NIH: alergias a medicamentos · Colegio Americano de Alergia, Asma e Inmunología: penicilina. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
 
-Seguí con Alimentos
+Siga con Alimentos
 
 ---
 
@@ -302,7 +354,7 @@ Alergias / Alimentos
 
 Ronchas, hinchazón o malestar después de comer. Primero hay que saber si es alergia o intolerancia.
 
-Cuándo es urgencia. Si aparece falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo, es una urgencia: llamá al 107 o andá a la guardia más cercana. No esperes a que se pase.
+Cuándo es urgencia. Si aparece falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo, es una urgencia: llame al 107 o vaya a la guardia más cercana. No espere a que se pase.
 
 ## ¿Alergia o intolerancia?
 En la alergia participa el sistema inmunitario, y a veces alcanza con una cantidad mínima. La intolerancia, como la de la lactosa, es un problema para digerir: molesta, pero se maneja distinto.
@@ -312,21 +364,23 @@ En la alergia participa el sistema inmunitario, y a veces alcanza con una cantid
 - Ronchas o picazón al rato de comer
 - Hinchazón de labios o párpados
 - Picazón en la boca con algunas frutas
-- Vómitos o dolor de panzaEn chicos, las reacciones graves suelen ser por maní, frutos secos, pescado, mariscos o leche.
+- Vómitos o dolor de panza
+En chicos, las reacciones graves suelen ser por maní, frutos secos, pescado, mariscos o leche.
 
 ## Qué anotar
 
-- Qué comiste, con la marca si era envasado
+- Qué comió, con la marca si era envasado
 - Cuánto tardó en aparecer
 - Cuánto duró
-- Si habías hecho ejercicio, o tomado alcohol o algún remedio
+- Si había hecho ejercicio, o tomado alcohol o algún remedio
 
 ## Cómo se estudia
-Con la consulta, pruebas en la piel y análisis cuando hacen falta. Un resultado positivo solo no alcanza para sacar un alimento: se lee junto con lo que te pasó. No le saques alimentos a un chico por tu cuenta.
+Con la consulta, pruebas en la piel y análisis cuando hacen falta. Un resultado positivo solo no alcanza para sacar un alimento: se lee junto con lo que le pasó. No le saque alimentos a un chico por su cuenta.
+Los paneles de IgG que prometen decirle qué alimentos le caen mal no sirven para esto: tener IgG a lo que uno come es normal.
 
-Fuentes: Mayo Clinic: anafilaxia · MedlinePlus: alergia a los alimentos. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
+Fuentes: Mayo Clinic: anafilaxia · MedlinePlus: alergia alimentaria · AAAAI: el mito de los paneles de IgG, en inglés. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
 
-Seguí con Laboral
+Siga con Laboral
 
 ---
 
@@ -353,17 +407,133 @@ Mejora los fines de semana o en vacaciones y vuelve al retomar. A veces engaña:
 
 - Estornudos, ojos rojos, nariz tapada
 - Tos, chillido en el pecho o falta de aire
-- Manos con ronchas, rojas o agrietadasSi hay síntomas en el pecho, no lo dejes pasar: seguir expuesto puede dejar un daño permanente.
+- Manos con ronchas, rojas o agrietadas
+Si hay síntomas en el pecho, no lo deje pasar: seguir expuesto puede dejar un daño permanente.
 
 ## Qué llevar
 
-- Qué hacés y con qué productos trabajás
-- Las fichas de seguridad, si las conseguís
-- Un registro de una o dos semanas: día, síntomas y si trabajaste
+- Qué hace y con qué productos trabaja
+- Las fichas de seguridad, si las consigue
+- Un registro de una o dos semanas: día, síntomas y si trabajó
 
 Fuentes: Mayo Clinic: asma ocupacional · CDC / NIOSH: asma relacionada con el trabajo. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
 
-Seguí con Pastos
+Siga con Piel
+
+---
+
+Página: https://www.alergiaborthaburu.com.ar/alergia-piel.html
+
+Alergias / Piel
+
+# Urticaria y dermatitis
+
+Urticaria, dermatitis atópica y dermatitis de contacto pican las tres, pero no son lo mismo ni se estudian igual.
+
+Cuándo es urgencia. Si aparece falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo, es una urgencia: llame al 107 o vaya a la guardia más cercana. No espere a que se pase.
+
+## Urticaria
+Ronchas que pican, cambian de forma y se van en minutos u horas para salir en otro lado. Es raro que una misma roncha dure más de dos días.
+Pueden dispararla un remedio, un alimento, una infección, el frío o la presión sobre la piel. Muchas veces no se encuentra la causa. Si sigue más de seis semanas se llama crónica.
+
+## Dermatitis atópica
+Piel seca que pica mucho, sobre todo en pliegues de codos y rodillas. En bebés suele empezar por la cara. Va y viene durante años.
+Es frecuente en personas con asma o rinitis, pero no la causa una alergia. El frío, la lana, los perfumes y el estrés la pueden empeorar.
+
+## Dermatitis de contacto
+Aparece donde algo tocó la piel: un aro, un reloj, una tintura, un guante, una crema. Si es alérgica, puede tardar uno o dos días en salir, y por eso cuesta darse cuenta.
+También puede ser irritación, sin alergia, por jabones o detergentes.
+
+## Qué llevar
+
+- Fotos de la piel en el peor momento
+- Cuánto duró cada roncha
+- Los productos sospechosos, o una foto de la etiqueta
+- Los remedios que tomó esos días
+
+Fuentes: MedlinePlus: urticaria · dermatitis atópica · dermatitis de contacto. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
+
+Siga con Asma
+
+---
+
+Página: https://www.alergiaborthaburu.com.ar/alergia-asma.html
+
+Alergias / Asma
+
+# Asma y alergia
+
+Los bronquios se inflaman y se cierran. En muchas personas lo dispara una alergia, y saber cuál ayuda a prevenir.
+
+Cuándo es urgencia. Mucha dificultad para respirar, no poder hablar de corrido, labios azulados o mucho sueño durante un ataque: llame al 107 o vaya a la guardia más cercana.
+
+## Cómo se nota
+
+- Tos, muchas veces de noche
+- Silbido al respirar
+- Pecho apretado
+- Falta de aire al correr o subir escaleras
+A veces la tos es el único síntoma. Entre un ataque y otro puede sentirse bien.
+
+## Qué la dispara
+
+- Ácaros, pólenes, mascotas y hongos
+- Resfríos y otros virus
+- Humo de cigarrillo
+- Aire frío y ejercicio
+- Sustancias del trabajo
+- En algunas personas, la aspirina y otros antiinflamatorios
+
+## Cómo se estudia
+Con la consulta y una espirometría, que mide cómo sale el aire. Si se sospecha alergia, se suma la prueba en la piel.
+
+## Lo que no conviene
+
+- Dejar el tratamiento de todos los días porque se siente bien
+- Vivir a fuerza de inhalador de rescate sin consultar
+- Suspender el inhalador antes de un estudio sin preguntar
+
+Fuentes: MedlinePlus: asma. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
+
+Siga con Picaduras
+
+---
+
+Página: https://www.alergiaborthaburu.com.ar/alergia-picaduras.html
+
+Alergias / Picaduras
+
+# Picaduras de insectos
+
+Que se hinche donde picó es lo esperable. Otra cosa es que aparezca algo lejos de la picadura.
+
+Cuándo es urgencia. Si aparece falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo, es una urgencia: llame al 107 o vaya a la guardia más cercana. No espere a que se pase.
+
+## ¿Normal o alergia?
+Dolor, picazón e hinchazón en el lugar son una reacción común, aunque moleste varios días.
+Ronchas por todo el cuerpo, vómitos, mareo, hinchazón de cara o falta de aire ya son una reacción general. Es una urgencia.
+
+## Qué hacer
+
+- Si quedó el aguijón, sáquelo raspando con una tarjeta, sin apretarlo con una pinza
+- Lavar con agua y jabón
+- Hielo envuelto en un trapo, de a 10 minutos
+- Sacarse los anillos si la picadura es en la mano
+Si un médico ya le indicó adrenalina por una reacción anterior, úsela enseguida y después llame al 107.
+
+## Cómo evitarlas
+
+- No andar descalzo en el pasto
+- Tapar las gaseosas y los vasos afuera
+- No usar perfume si va al campo
+- Alejarse despacio, sin manotear
+
+## Cuándo consultar
+Si tuvo una reacción general por una abeja o una avispa, aunque se haya pasado, tiene que ver a un alergista. Anote qué insecto fue, cuánto tardó y qué sintió.
+
+Fuentes: MedlinePlus: mordeduras y picaduras de insectos. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
+
+Siga con Pastos
 
 ---
 
@@ -371,43 +541,40 @@ Página: https://www.alergiaborthaburu.com.ar/estudios.html
 
 # Estudios y tratamientos
 
-Ningún estudio se hace sin consulta: el médico decide cuál corresponde en cada caso.
+Ningún estudio se hace sin consulta: el médico decide cuál corresponde en cada caso. Vea cómo prepararse.
 
 - Consulta de alergia e inmunología
 
-Todo empieza acá. Contás qué te pasa, cuándo y desde cuándo, y el médico decide si hace falta algún estudio.
-Más detalle
-Traé los estudios que tengas y la lista de remedios que tomás.
+Todo empieza acá. Usted cuenta qué le pasa, cuándo y desde cuándo, y el médico decide si hace falta algún estudio.
+Qué traer: Los estudios que tenga y la lista de remedios que toma. Lista completa.
 
 - Pruebas de alergia en la piel
 
-Se ponen gotas de distintos alérgenos en el antebrazo y se hace una punción muy superficial. Si sos alérgico, aparece una roncha chica en ese punto.
-Más detalle
-También se llama prick test o TPPC. Los antialérgicos pueden tapar el resultado. El médico te dice cuáles dejar y cuántos días antes. No suspendas nada por tu cuenta.
+Se ponen gotas de distintos alérgenos en el antebrazo y se hace una punción muy superficial. Si es alérgico, aparece una roncha chica en ese punto. También se llama prick test o TPPC.
+Resultado: A los 15 o 20 minutos.
+Antes: Los antialérgicos pueden tapar el resultado. El médico le dice cuáles dejar y cuántos días. No suspenda nada por su cuenta.
 
 - Alergia a medicamentos y contrastes
 
-Si tuviste una reacción con un remedio, una anestesia o un contraste, se busca la causa y qué alternativas hay.
-Más detalle
-Según el caso se piden análisis de sangre: IgE total, IgE específicas, TDBH. Qué anotar antes de venir.
+Si tuvo una reacción con un remedio, una anestesia o un contraste, se busca la causa y qué alternativas hay.
+Análisis: Según el caso, sangre: IgE total, IgE específicas, TDBH.
+Antes: Qué anotar para la consulta.
 
 - Espirometría computada
 
-Mide cuánto aire movés y a qué velocidad. Soplás fuerte en una boquilla, usás un broncodilatador, esperás unos 15 minutos y repetís.
-Más detalle
-Se usa para estudiar el asma y otras causas de falta de aire. No suspendas los inhaladores por tu cuenta: preguntá antes del estudio.
+Mide cuánto aire mueve y a qué velocidad. Sopla fuerte en una boquilla, usa un broncodilatador y repite. Sirve para estudiar el asma y otras causas de falta de aire.
+Espera: Unos 15 minutos entre un soplido y otro.
+Antes: No suspenda los inhaladores por su cuenta: pregunte.
 
 - Alergia laboral
 
 Para síntomas que aparecen o empeoran en el trabajo. Se buscan las sustancias que los provocan.
-Más detalle
-Si podés, traé el nombre de los productos con los que trabajás. Más sobre alergia laboral.
+Qué traer: El nombre de los productos con los que trabaja. Más sobre alergia laboral.
 
 - Inmunoterapia sublingual
 
-Tratamiento que se pone debajo de la lengua, para algunos alérgenos del aire. Requiere diagnóstico médico previo.
-Más detalle
-El médico evalúa en la consulta si es una opción para vos.
+Tratamiento que se pone debajo de la lengua, para algunos alérgenos del aire.
+Antes: Requiere diagnóstico médico. En la consulta se evalúa si es una opción para usted.
 
 Fuentes: MedlinePlus, pruebas en la piel · Mayo Clinic, espirometría.
 
@@ -427,20 +594,23 @@ Alergia e Inmunología
 - Dr. Héctor Suli
 Alergia e Inmunología
 
+¿Es médico y quiere derivar a un paciente? Información para colegas
+
 ---
 
 Página: https://www.alergiaborthaburu.com.ar/turnos.html
 
 # Turnos y horario
 
-Completá tres datos y se abre WhatsApp con el mensaje escrito. Si preferís hablar, llamá al 11 4715 1383.
+Complete tres datos y se abre WhatsApp con el mensaje escrito. Si prefiere hablar, llame al 11 4715 1383.
 
 ## Qué traer
 
 - Credencial y documento
-- Estudios anteriores, si tenés
-- Lista de los remedios que tomás
+- Estudios anteriores, si tiene
+- Lista de los remedios que toma
 - Fotos de la piel, si la reacción ya se fue
+Cómo prepararse, con hoja para imprimir
 
 ## Horario
 
@@ -458,40 +628,40 @@ Sábado Cerrado
 
 Domingo Cerrado 
 
-En feriados, preguntá antes de venir.
+En feriados, pregunte antes de venir.
 
 ## Coberturas
 
 OSDEOmint
 
-¿Tenés otra? Escribinos antes de sacar turno.
+¿Tiene otra? Escríbanos antes de sacar turno.
 
 ---
 
 Página: https://www.alergiaborthaburu.com.ar/preguntas.html
 
 # Preguntas frecuentes
-Lo que más conviene saber antes de venir.
+Busque una palabra
 
 ## Turnos
 ¿Cómo pido un turno?
-Por WhatsApp al 11 3602 1480 o por teléfono al 11 4715 1383. También podés usar el formulario de Turnos, que te arma el mensaje.
+Por WhatsApp al 11 3602 1480 o por teléfono al 11 4715 1383. También puede usar el formulario de Turnos, que le arma el mensaje.
 
 ¿Qué coberturas atienden?
-OSDE y Omint. Si tenés otra, escribinos antes de sacar turno.
+OSDE y Omint. Si tiene otra, escríbanos antes de sacar turno.
 
 ¿En qué horario atienden?
 Lunes, martes y jueves de 9 a 18. Miércoles y viernes de 9 a 12. Sábados y domingos está cerrado.
 
 ¿Qué llevo a la primera consulta?
-Credencial, documento, estudios anteriores y la lista de los remedios que tomás. Si tuviste ronchas y ya se fueron, una foto ayuda mucho.
+Credencial, documento, estudios anteriores y la lista de los remedios que toma. Si tuvo ronchas y ya se fueron, una foto ayuda mucho. En Antes de venir está la lista para imprimir.
 
 ¿Dónde queda?
 En Junín 1390, planta baja, entre Juncal y Peña, Recoleta. En Cómo llegar está el mapa con el camino desde el subte.
 
 ## Estudios
 ¿Tengo que dejar el antialérgico antes de la prueba en la piel?
-Casi siempre sí, porque tapa el resultado. Cuántos días antes depende del remedio: preguntanos por el que tomás. No dejes otra medicación por tu cuenta.
+Casi siempre sí, porque tapa el resultado. Cuántos días antes depende del remedio: pregúntenos por el que toma. No deje otra medicación por su cuenta.
 
 ¿Duele la prueba en la piel?
 Es una punción muy superficial. Molesta un poco y, si da positivo, ese punto pica un rato.
@@ -499,18 +669,151 @@ Es una punción muy superficial. Molesta un poco y, si da positivo, ese punto pi
 ¿Para qué sirve la espirometría?
 Mide cómo entra y sale el aire de los pulmones. Ayuda a estudiar el asma y otras causas de falta de aire.
 
+¿Desde qué edad se puede hacer la prueba en la piel?
+No hay una edad mínima fija. En los más chiquitos se interpreta con más cuidado. Si el turno es para un chico, díganos la edad antes de reservar.
+
+¿Puedo ir con síntomas?
+A la consulta, sí. Si está muy brotado, el médico puede dejar la prueba en la piel para otro día. Si le falta el aire, no espere turno: vaya a la guardia.
+
 ¿Me puedo hacer las pruebas sin consulta?
-No. Primero te ve el médico, que decide si hacen falta y cuáles.
+No. Primero está la consulta con el médico, que decide si hacen falta y cuáles.
 
 ## Alergias
 ¿Cómo sé si es alergia o resfrío?
-La alergia pica, no da fiebre y puede durar semanas. El resfrío suele irse en una o dos semanas. Si te pasa todos los años en la misma época, conviene estudiarlo.
+La alergia pica, no da fiebre y puede durar semanas. El resfrío suele irse en una o dos semanas. Si le pasa todos los años en la misma época, conviene estudiarlo.
 
 ¿Se puede empezar con alergia de grande?
-Sí. Puede aparecer a cualquier edad, incluso con algo que siempre toleraste.
+Sí. Puede aparecer a cualquier edad, incluso con algo que siempre toleró.
+
+¿Es lo mismo alergia que intolerancia a un alimento?
+No. En la alergia reaccionan las defensas y puede ser grave con una cantidad mínima. La intolerancia es un problema para digerir. En Alimentos está explicado.
+
+¿Sirven los análisis de IgG para saber qué alimentos me caen mal?
+No. Tener IgG contra lo que uno come es normal, no significa que le haga mal. La Academia Americana de Alergia, Asma e Inmunología no recomienda usarlos. Antes de sacar alimentos, consulte.
+
+Me dijeron de chico que soy alérgico a la penicilina. ¿Lo soy?
+Puede que no. Muchas personas cargan con ese diagnóstico sin haberlo estudiado. No lo pruebe por su cuenta: traiga lo que recuerde de esa reacción y el médico ve cómo seguir.
+
+Uso un spray para destaparme la nariz todos los días. ¿Está bien?
+Los descongestivos en gotas o spray, usados más de tres días seguidos, pueden terminar tapando más. No es lo mismo que un spray recetado para la alergia: pregunte cuál tiene.
+
+¿Qué ve un inmunólogo?
+Las defensas. Conviene preguntarle a su médico si las infecciones se repiten mucho o cuestan curarse: por ejemplo, dos neumonías en un año, o cuatro otitis en un año.
 
 ¿Cuándo es una urgencia?
-Falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo. No esperes turno: llamá al 107 o andá a la guardia más cercana.
+Falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo. No espere turno: llame al 107 o vaya a la guardia más cercana.
+
+---
+
+Página: https://www.alergiaborthaburu.com.ar/antes-de-venir.html
+
+# Antes de venir
+Lo que conviene hacer antes de la consulta y de la prueba en la piel.
+
+- Cuando saca el turno
+Cuente si va por primera vez, a un control o con una orden para un estudio. Avise qué antialérgico toma y pregunte si hay que dejarlo y cuántos días antes. Un jarabe para el resfrío o una pastilla para dormir también pueden tener antialérgico.
+
+- Lo que no se deja por su cuenta
+Inhaladores, corticoides, remedios para la presión, el corazón o el ánimo. Si duda, pregunte. Si no aguanta sin el antialérgico, dígalo: hay otras formas de estudiar la alergia.
+
+- El día anterior
+Junte los estudios que tenga, la lista de remedios y las fotos de la piel. Si sospecha de un producto, sáquele una foto a la etiqueta.
+
+- Ese día
+Venga con ropa que deje libre el antebrazo. Si le toca la prueba en la piel, el resultado se lee a los 15 o 20 minutos. Si le falta el aire, no venga al consultorio: vaya a la guardia.
+
+## Hoja para anotar
+
+Complétela cada vez que le pase y tráigala. Tres episodios bien anotados dicen más que un «me pasa siempre».
+
+ 1 2 3 
+
+Qué sintió 
+
+Fecha y hora 
+
+Dónde estaba 
+
+Qué comió o tomó antes 
+
+Cuánto duró 
+
+Con qué se fue 
+
+Fuentes: MedlinePlus: pruebas en la piel. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
+
+---
+
+Página: https://www.alergiaborthaburu.com.ar/escuela.html
+
+# Alergia y escuela
+Qué dejar por escrito al empezar las clases si su hijo tiene asma o una alergia que puede ser grave.
+
+## Pídale al médico
+
+- Un plan escrito y firmado, con qué hacer si aparecen síntomas
+- Nombre, dosis y horario de cada remedio
+- La lista de lo que tiene que evitar
+
+## Deje en la escuela
+
+- Una copia del plan para el docente, el de educación física y dirección
+- El remedio indicado, a mano y sin vencer
+- Dos teléfonos que atiendan siempre
+
+## Hable con el docente
+
+- Cómo empieza una reacción en su hijo
+- Cumpleaños, excursiones y campamentos
+- Que no comparta comida, si la alergia es a un alimento
+- Que haga gimnasia: con el asma controlada se puede
+
+## Si pasa algo
+
+- Seguir el plan escrito
+- Si tiene adrenalina indicada, aplicarla enseguida
+- Llamar al 107 y después a la familia
+- No dejarlo solo
+
+Señales de urgencia. Falta de aire, hinchazón de labios, lengua o garganta, mareo o desmayo.
+
+Fuentes: MedlinePlus: asma y la escuela · MedlinePlus: alergia alimentaria. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
+
+---
+
+Página: https://www.alergiaborthaburu.com.ar/colegas.html
+
+# Para colegas
+Cuándo puede servir una interconsulta y qué conviene que traiga el paciente.
+
+Cuándo derivar Aclaración 
+
+Rinitis o asma que no se controla Con el tratamiento habitual bien hecho. 
+
+Sospecha de alergia a un medicamento Sobre todo a penicilina, o antes de un estudio con contraste con una reacción previa. 
+
+Reacción a un alimento Antes de indicar una dieta de exclusión, en especial en chicos. 
+
+Anafilaxia o reacción general a una picadura Aunque se haya resuelto en la guardia. 
+
+Urticaria de más de seis semanas O con angioedema. 
+
+Síntomas que mejoran fuera del trabajo Respiratorios o de piel. 
+
+Infecciones repetidas o difíciles de curar Dos neumonías o cuatro otitis en un año, por ejemplo. 
+
+## Qué sirve que traiga
+
+- Motivo de la derivación y diagnóstico presuntivo
+- Medicación actual, con dosis
+- Estudios previos: laboratorio, espirometría, imágenes
+- Si hubo una reacción: qué, cuándo, en cuánto tiempo y cómo se trató
+
+## Contacto
+Teléfono 11 4715 1383 o administracion@alergiaborthaburu.com.ar. El paciente pide el turno por WhatsApp.
+No mande datos del paciente por chat: que venga con la derivación.
+
+Fuentes: MedlinePlus: pruebas en la piel · MedlinePlus: alergia alimentaria · MedlinePlus: mordeduras y picaduras de insectos · MedlinePlus: urticaria · Colegio Americano de Alergia, Asma e Inmunología: penicilina · Fundación Jeffrey Modell: señales de inmunodeficiencia primaria. Actualizado el 21 de diciembre de 2026. No reemplaza la consulta.
 
 ---
 
