@@ -13,8 +13,8 @@
   --marca-fuerte:#12358a;
   --marca-suave:#d5e0f7;
   --alerta:#b42318;
-  --verde:#14713c;
-  --verde-fuerte:#0d5229;
+  --verde:var(--marca);
+  --verde-fuerte:var(--marca-fuerte);
   --subte-h:#ffd100;
 
   --serif:Gelasio,Georgia,"Times New Roman",serif;
@@ -375,7 +375,7 @@ figcaption a{color:inherit}
 .nota-cab .cta{font-size:19px;margin-top:20px}
 .cta + .botones{margin-top:16px}
 
-/* Turnos por WhatsApp en verde */
+/* Botones de WhatsApp: usan --verde, que hoy es el azul de la marca */
 .btn.lleno.verde{background:var(--verde);border-color:var(--verde)}
 .btn.lleno.verde:hover{background:var(--verde-fuerte);border-color:var(--verde-fuerte)}
 
